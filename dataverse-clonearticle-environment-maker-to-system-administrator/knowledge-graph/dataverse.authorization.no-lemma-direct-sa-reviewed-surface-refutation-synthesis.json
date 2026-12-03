@@ -1,0 +1,191 @@
+{
+  "_neighbor_edges": [
+    {
+      "relation": "parent",
+      "source": "dataverse.authorization",
+      "target": "dataverse.authorization.connector-generateentitycatalog-caller-bound-sdkstep-not-direct-sa-source-closure"
+    }
+  ],
+  "active_lane": "dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis",
+  "allowed_next_test_kind": "source-refresh",
+  "boundary": {
+    "actor": "A default delegated human below any imported Service Writer lemma.",
+    "asset": "The currently reviewed retained-source set of Microsoft-shipped Dataverse execution surfaces that could have yielded direct System Administrator-equivalent authority.",
+    "guard": "A no-lemma direct-SA claim must not survive unless at least one reviewed execution surface remains baseline-reachable, preserves attacker control after stronger-context rebinding, and reaches a direct authority-bearing sink.",
+    "id": "dataverse.authorization.no-lemma-direct-sa-reviewed-surface-refutation-synthesis",
+    "operation": "Refresh the historical 27-child synthesis with the 25 independently validated post-Z3370 direct-SA child closures.",
+    "preserved_invariant": "The reviewed-corpus refutation is only as broad as the independently validated child predicates it actually includes.",
+    "result": "tested-negative",
+    "schema_version": 1,
+    "starting_authority": "Baseline Dataverse user with no privileged Dataverse role and no imported Service Writer lemma.",
+    "unauthorized_end_state": "Any reviewed Microsoft-shipped execution surface directly grants the attacker System Administrator or another deterministic SA-equivalent role or capability."
+  },
+  "boundary_test": {
+    "candidate": {
+      "evidence": [
+        "not-in-package:test-runs/z3423-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh/artifacts/no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh.json"
+      ],
+      "name": "reviewed-surface-set-contains-direct-sa-witness",
+      "passed": false
+    },
+    "negative_control": {
+      "evidence": [
+        "not-in-package:test-runs/z3423-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh/artifacts/no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh.json",
+        "wiki/no-lemma-direct-sa-reviewed-surface-refutation-synthesis.md"
+      ],
+      "name": "combined-50-child-reviewed-set-has-no-direct-sa-witness",
+      "passed": true
+    },
+    "positive_control": {
+      "evidence": [
+        "not-in-package:test-runs/z3423-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh/artifacts/no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh.json",
+        "not-in-package:test-runs/z3370-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis/summary.json",
+        "not-in-package:test-runs/z3372-dataverse-notifyonworkflowupdate-email-system-read-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3373-dataverse-pm-getdatalakefolder-readshare-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3376-dataverse-smartdataimport-fixed-async-ingestion-role-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3378-dataverse-connector-generateentitycatalog-caller-bound-sdkstep-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3381-dataverse-desktopflow-claims-system-read-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3384-dataverse-desktopflow-saveaccess-system-read-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3385-dataverse-refreshprocess-triggermapcompute-caller-bound-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3387-dataverse-prevalidate-statecode-statuscode-system-category-read-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3392-dataverse-gethostedrpacapacity-caller-bound-capacity-read-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3394-dataverse-processmining-capacityoverage-fixed-maintenance-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3395-dataverse-retrieveenvironmentvariablevalueforcs-allowlisted-output-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3396-dataverse-aiflows-update-system-category-read-caller-bound-policy-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3397-dataverse-desktopflow-postop-dlp-queue-caller-bound-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3402-dataverse-downloadmobileappbuild-public-current-user-artifact-write-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3404-dataverse-validateconnectorforaiplugins-private-caller-bound-validation-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3406-dataverse-bulkharvestcaseidentification-private-caller-bound-harvest-state-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3410-dataverse-bulkharvestbatchcompletion-private-caller-bound-harvest-aggregate-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3411-dataverse-reporttomonitoringhub-private-telemetry-write-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3412-dataverse-getlicenseandcapacitydetails-private-license-read-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3413-dataverse-checkfeaturestatus-private-feature-read-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3415-dataverse-gettenantcapacitydetail-private-capacity-read-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3416-dataverse-checkcopilotaccess-initiating-user-bound-not-direct-sa-source-closure/summary.json",
+        "not-in-package:test-runs/z3417-dataverse-createflowmachinenetwork-credential-reread-not-direct-sa-source-closure/summary.json"
+      ],
+      "name": "historical-synthesis-plus-23-validated-additive-closures",
+      "passed": true
+    },
+    "postmortem_hypothesis": "The direct-SA conjecture still fails across the current reviewed retained-source set because the historical 27-child synthesis plus the 23 additive closures all stop at fixed, caller-bound, read-only, output-only, or product-local sinks before actor-bound authority transfer.",
+    "predicate": "no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh",
+    "readback": {
+      "evidence": [
+        "not-in-package:test-runs/z3423-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh/artifacts/no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh.json",
+        "not-in-package:test-runs/z3370-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis/summary.json",
+        "wiki/no-lemma-direct-sa-reviewed-surface-refutation-synthesis.md"
+      ],
+      "name": "reviewed-corpus-synthesis-refresh",
+      "verified": true
+    },
+    "schema_version": 1
+  },
+  "confidence": "high",
+  "created_at": "2026-07-16T07:52:38Z",
+  "edges": {
+    "related": [
+      "dataverse.authorization.dynamic-privileged-dispatcher-source-closure",
+      "dataverse.authorization.processmining-generated-customapi-executable-admission-source-closure",
+      "dataverse.authorization.desktopflow-dlp-system-read-statecode-not-direct-sa-source-closure",
+      "dataverse.authorization.smartdataimport-fixed-async-ingestion-role-not-direct-sa-source-closure",
+      "dataverse.authorization.connector-generateentitycatalog-caller-bound-sdkstep-not-direct-sa-source-closure",
+      "dataverse.authorization.desktopflow-claims-system-read-not-direct-sa-source-closure",
+      "dataverse.authorization.desktopflow-saveaccess-system-read-not-direct-sa-source-closure",
+      "dataverse.authorization.refreshprocess-triggermapcompute-caller-bound-not-direct-sa-source-closure",
+      "dataverse.authorization.prevalidate-statecode-statuscode-system-category-read-not-direct-sa-source-closure",
+      "dataverse.authorization.gethostedrpacapacity-caller-bound-capacity-read-not-direct-sa-source-closure",
+      "dataverse.authorization.processmining-capacityoverage-fixed-maintenance-not-direct-sa-source-closure",
+      "dataverse.authorization.retrieveenvironmentvariablevalueforcs-allowlisted-output-not-direct-sa-source-closure",
+      "dataverse.authorization.aiflows-update-system-category-read-caller-bound-policy-not-direct-sa-source-closure",
+      "dataverse.authorization.desktopflow-postop-dlp-queue-caller-bound-not-direct-sa-source-closure",
+      "dataverse.authorization.downloadmobileappbuild-public-current-user-artifact-write-not-direct-sa-source-closure",
+      "dataverse.authorization.validateconnectorforaiplugins-private-caller-bound-validation-not-direct-sa-source-closure",
+      "dataverse.authorization.bulkharvestcaseidentification-private-caller-bound-harvest-state-not-direct-sa-source-closure",
+      "dataverse.authorization.bulkharvestbatchcompletion-private-caller-bound-harvest-aggregate-not-direct-sa-source-closure",
+      "dataverse.authorization.reporttomonitoringhub-private-telemetry-write-not-direct-sa-source-closure",
+      "dataverse.authorization.getlicenseandcapacitydetails-private-license-read-not-direct-sa-source-closure",
+      "dataverse.authorization.checkfeaturestatus-private-feature-read-not-direct-sa-source-closure",
+      "dataverse.authorization.gettenantcapacitydetail-private-capacity-read-not-direct-sa-source-closure",
+      "dataverse.authorization.checkcopilotaccess-initiating-user-bound-not-direct-sa-source-closure",
+      "dataverse.authorization.createflowmachinenetwork-credential-reread-not-direct-sa-source-closure",
+      "dataverse.authorization.modernflow-systemuser-processstage-index-not-direct-sa-source-closure",
+      "dataverse.authorization.knowledgeharvest-recurring-disabled-jobs-not-direct-sa-source-closure",
+      "dataverse.authorization.post-z3439-direct-authority-sink-delta-scan-source-closure",
+      "dataverse.authorization.clonearticleprivileges.prvwriterole-gated-not-direct-sa-source-closure",
+      "dataverse.authorization.post-z3449-direct-role-systemuser-writer-census-source-closure",
+      "dataverse.authorization.post-z3451-executable-metadata-writer-census-source-closure",
+      "dataverse.authorization.customapi-alias-direct-authority-sink-census-source-closure",
+      "dataverse.authorization.adminusersync-fno-virtual-entity-default-scope-source-closure",
+      "dataverse.authorization.sla-kpi-dead-private-system-workflow-create-not-direct-sa-source-closure",
+      "dataverse.authorization.sla-customtimeworkflow-system-step-read-caller-bound-activation-not-direct-sa-source-closure",
+      "dataverse.authorization.powerva-botcomponent-connectionreference-system-delete-not-direct-sa-source-closure",
+      "dataverse.authorization.post-z3474-exact-sink-tail-census-source-closure"
+    ]
+  },
+  "evidence": [
+    "not-in-package:test-runs/z3370-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis/summary.json",
+    "not-in-package:test-runs/z3370-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis/results.md",
+    "not-in-package:test-runs/z3370-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis/artifacts/no-lemma-direct-sa-reviewed-surface-refutation-synthesis.json",
+    "wiki/no-lemma-direct-sa-reviewed-surface-refutation-synthesis.md",
+    "not-in-package:test-runs/z3392-dataverse-gethostedrpacapacity-caller-bound-capacity-read-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3392-dataverse-gethostedrpacapacity-caller-bound-capacity-read-not-direct-sa-source-closure/results.md",
+    "not-in-package:wiki/dataverse/gethostedrpacapacity-caller-bound-capacity-read-not-direct-sa-source-closure.md",
+    "not-in-package:test-runs/z3394-dataverse-processmining-capacityoverage-fixed-maintenance-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3395-dataverse-retrieveenvironmentvariablevalueforcs-allowlisted-output-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3396-dataverse-aiflows-update-system-category-read-caller-bound-policy-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3397-dataverse-desktopflow-postop-dlp-queue-caller-bound-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3402-dataverse-downloadmobileappbuild-public-current-user-artifact-write-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3404-dataverse-validateconnectorforaiplugins-private-caller-bound-validation-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3406-dataverse-bulkharvestcaseidentification-private-caller-bound-harvest-state-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3410-dataverse-bulkharvestbatchcompletion-private-caller-bound-harvest-aggregate-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3411-dataverse-reporttomonitoringhub-private-telemetry-write-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3412-dataverse-getlicenseandcapacitydetails-private-license-read-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3413-dataverse-checkfeaturestatus-private-feature-read-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3415-dataverse-gettenantcapacitydetail-private-capacity-read-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3416-dataverse-checkcopilotaccess-initiating-user-bound-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3417-dataverse-createflowmachinenetwork-credential-reread-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3423-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh/summary.json",
+    "not-in-package:test-runs/z3423-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh/results.md",
+    "not-in-package:test-runs/z3423-dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh/artifacts/no-lemma-direct-sa-reviewed-surface-refutation-synthesis-refresh.json",
+    "not-in-package:test-runs/z3437-dataverse-modernflow-systemuser-processstage-index-not-direct-sa-source-closure/summary.json",
+    "not-in-package:wiki/dataverse/modernflow-systemuser-processstage-index-not-direct-sa-source-closure.md",
+    "not-in-package:test-runs/z3439-dataverse-knowledgeharvest-recurring-disabled-jobs-not-direct-sa-source-closure/summary.json",
+    "not-in-package:test-runs/z3443-dataverse-post-z3439-direct-authority-sink-delta-scan-source-closure/summary.json",
+    "not-in-package:wiki/dataverse/post-z3439-direct-authority-sink-delta-scan-source-closure.md",
+    "test-runs/z3449-dataverse-clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure/summary.json",
+    "wiki/clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure.md",
+    "not-in-package:test-runs/z3451-dataverse-post-z3449-direct-role-systemuser-writer-census-source-closure/summary.json",
+    "wiki/post-z3449-direct-role-systemuser-writer-census-source-closure.md",
+    "not-in-package:test-runs/z3460-dataverse-adminusersync-fno-virtual-entity-default-scope-source-closure/summary.json",
+    "not-in-package:wiki/dataverse/adminusersync-fno-virtual-entity-default-scope-source-closure.md",
+    "not-in-package:test-runs/z3464-dataverse-knowledge-solutionprovision-fixed-config-caller-bound-import-not-direct-sa-source-closure/summary.json",
+    "not-in-package:wiki/dataverse/knowledge-solutionprovision-fixed-config-caller-bound-import-not-direct-sa-source-closure.md",
+    "not-in-package:test-runs/z3468-dataverse-sla-kpi-dead-private-system-workflow-create-not-direct-sa-source-closure/results.md",
+    "not-in-package:test-runs/z3468-dataverse-sla-kpi-dead-private-system-workflow-create-not-direct-sa-source-closure/summary.json",
+    "not-in-package:wiki/dataverse/sla-kpi-dead-private-system-workflow-create-not-direct-sa-source-closure.md",
+    "not-in-package:test-runs/z3471-dataverse-sla-customtimeworkflow-system-step-read-caller-bound-activation-not-direct-sa-source-closure/results.md",
+    "not-in-package:test-runs/z3471-dataverse-sla-customtimeworkflow-system-step-read-caller-bound-activation-not-direct-sa-source-closure/summary.json",
+    "not-in-package:wiki/dataverse/sla-customtimeworkflow-system-step-read-caller-bound-activation-not-direct-sa-source-closure.md",
+    "not-in-package:test-runs/z3474-dataverse-powerva-botcomponent-connectionreference-system-delete-not-direct-sa-source-closure/results.md",
+    "not-in-package:test-runs/z3477-dataverse-post-z3474-exact-sink-tail-census-source-closure/results.md",
+    "not-in-package:test-runs/z3477-dataverse-post-z3474-exact-sink-tail-census-source-closure/summary.json",
+    "not-in-package:test-runs/z3477-dataverse-post-z3474-exact-sink-tail-census-source-closure/artifacts/post-z3474-exact-sink-tail-census-source-closure.json"
+  ],
+  "frontier_tier": "T2",
+  "id": "dataverse.authorization.no-lemma-direct-sa-reviewed-surface-refutation-synthesis",
+  "kind": "boundary",
+  "label": "Dataverse no-lemma direct-SA reviewed-surface refutation synthesis",
+  "last_checked": "2026-07-16T11:58:11Z",
+  "next": [
+    "Reopen only with a new Microsoft-shipped execution surface, receiver source, or admitted live trace outside the reviewed set that reaches a direct role, systemuser, executable-admission, or equivalent SA-bearing sink."
+  ],
+  "next_decisive_test": "Recover one new Microsoft-shipped execution surface or receiver trace outside the reviewed set that retains caller control after stronger-context rebinding and reaches a direct role, systemuser, executable-admission, or other SA-equivalent sink.",
+  "notes": "Z3423 remains the synthesis artifact for the retained no-lemma direct-SA search. The reviewed child set still contains 58 independently validated negative closures; Z3477 adds a supplemental exact-sink residual stop line showing the remaining wikiMentioned=false tail has only three stronger-write rows, two already-closed families plus one ModernFlow RetrieveUnpublishedRequest scanner false positive, so no new direct-SA carrier survives in that residual slice.",
+  "parents": [
+    "dataverse.authorization"
+  ],
+  "protected_effect_distance": "3+",
+  "protected_effect_type": "durable_authority",
+  "status": "tested-negative",
+  "updated_at": "2026-07-16T13:31:52Z"
+}

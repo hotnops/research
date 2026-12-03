@@ -1,0 +1,55 @@
+{
+  "_neighbor_edges": [
+    {
+      "relation": "tests",
+      "source": "artifact.z3327-dataverse-processmining-fixed-role-direct-sa-closure",
+      "target": "dataverse.authorization"
+    },
+    {
+      "relation": "parent",
+      "source": "dataverse.authorization",
+      "target": "artifact.z3327-dataverse-processmining-fixed-role-direct-sa-closure"
+    },
+    {
+      "relation": "parent",
+      "source": "dataverse.authorization",
+      "target": "dataverse.authorization.pm-getdatalakefolder-readshare-not-direct-sa-source-closure"
+    },
+    {
+      "relation": "related",
+      "source": "dataverse.authorization.pm-getdatalakefolder-readshare-not-direct-sa-source-closure",
+      "target": "artifact.z3327-dataverse-processmining-fixed-role-direct-sa-closure"
+    }
+  ],
+  "active_lane": "dataverse-processmining-fixed-role-direct-sa-closure",
+  "allowed_next_test_kind": "protected-effect",
+  "confidence": "high",
+  "created_at": "2026-07-16T04:15:42Z",
+  "edges": {
+    "tests": [
+      "dataverse.authorization"
+    ]
+  },
+  "evidence": [
+    "test-runs/z3327-dataverse-processmining-fixed-role-direct-sa-closure/results.md",
+    "test-runs/z3327-dataverse-processmining-fixed-role-direct-sa-closure/summary.json",
+    "test-runs/z3327-dataverse-processmining-fixed-role-direct-sa-closure/artifacts/processmining-fixed-role-direct-sa-closure.json"
+  ],
+  "frontier_tier": "T1",
+  "id": "artifact.z3327-dataverse-processmining-fixed-role-direct-sa-closure",
+  "kill_condition": "Reopen only if later same-tenant privilege inventory shows the fixed Process Mining role gaining prvAssignRole or direct create/write privileges on pluginassembly, sdkmessageprocessingstepsecureconfig, customapi, mcptool, or allowedmcpclient.",
+  "kind": "artifact",
+  "label": "Z3327 Dataverse Process Mining fixed-role direct-SA closure",
+  "next": [
+    "Do not spend another cycle on the fixed Process Mining role grant. Continue only with a different execution surface that can expose direct role assignment, direct executable-admission write, or another concrete SA-equivalent protected effect."
+  ],
+  "next_decisive_test": "Do not spend another cycle on the fixed Process Mining role grant. Continue only with a different execution surface that can expose direct role assignment, direct executable-admission write, or another concrete SA-equivalent protected effect.",
+  "notes": "Z3327 closes the fixed Process Mining role as a direct SA-equivalent carrier under the no-lemma constraint: shipped source proves the SYSTEM-context assignment exists, while preserved same-tenant inventory resolves the assigned Process Mining User role to only prvReadCustomAPI and prvReadPluginAssembly and excludes it from prvAssignRole. Postmortem hypothesis: the branch terminates because the fixed shipped role is a read-only Process Mining user role rather than a direct authority carrier.",
+  "parents": [
+    "dataverse.authorization"
+  ],
+  "protected_effect_distance": "1",
+  "protected_effect_type": "durable_authority",
+  "status": "tested-negative",
+  "updated_at": "2026-07-16T04:16:29Z"
+}

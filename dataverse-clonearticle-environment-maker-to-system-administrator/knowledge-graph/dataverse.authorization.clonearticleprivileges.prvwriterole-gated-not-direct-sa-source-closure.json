@@ -1,0 +1,134 @@
+{
+  "_neighbor_edges": [
+    {
+      "relation": "parent",
+      "source": "dataverse.authorization",
+      "target": "dataverse.authorization.clonearticleprivileges.prvwriterole-gated-not-direct-sa-source-closure"
+    },
+    {
+      "relation": "parent",
+      "source": "dataverse.authorization",
+      "target": "dataverse.authorization.no-lemma-direct-sa-reviewed-surface-refutation-synthesis"
+    },
+    {
+      "relation": "parent",
+      "source": "dataverse.authorization",
+      "target": "dataverse.authorization.post-z3449-direct-role-systemuser-writer-census-source-closure"
+    },
+    {
+      "relation": "related",
+      "source": "dataverse.authorization.clonearticleprivileges.prvwriterole-gated-not-direct-sa-source-closure",
+      "target": "dataverse.authorization.no-lemma-direct-sa-reviewed-surface-refutation-synthesis"
+    },
+    {
+      "relation": "related",
+      "source": "dataverse.authorization.no-lemma-direct-sa-reviewed-surface-refutation-synthesis",
+      "target": "dataverse.authorization.clonearticleprivileges.prvwriterole-gated-not-direct-sa-source-closure"
+    },
+    {
+      "relation": "related",
+      "source": "dataverse.authorization.no-lemma-direct-sa-reviewed-surface-refutation-synthesis",
+      "target": "dataverse.authorization.post-z3449-direct-role-systemuser-writer-census-source-closure"
+    },
+    {
+      "relation": "related",
+      "source": "dataverse.authorization.post-z3449-direct-role-systemuser-writer-census-source-closure",
+      "target": "dataverse.authorization.clonearticleprivileges.prvwriterole-gated-not-direct-sa-source-closure"
+    },
+    {
+      "relation": "related",
+      "source": "dataverse.authorization.post-z3449-direct-role-systemuser-writer-census-source-closure",
+      "target": "dataverse.authorization.no-lemma-direct-sa-reviewed-surface-refutation-synthesis"
+    }
+  ],
+  "active_lane": "dataverse-no-lemma-direct-sa-reviewed-surface-refutation-synthesis",
+  "allowed_next_test_kind": "source-refresh",
+  "boundary": {
+    "actor": "A baseline Dataverse actor with default environment membership and no imported Service Writer lemma.",
+    "asset": "The shipped KnowledgeArticleFeatures CloneArticlePrivileges SYSTEM role-privilege post-step.",
+    "guard": "The native ReplacePrivilegesRole route must pass prvWriteRole authorization before the SYSTEM post-step can mutate any role.",
+    "id": "dataverse.authorization.clonearticleprivileges.prvwriterole-gated-not-direct-sa-source-closure",
+    "operation": "Join the recovered CloneArticlePrivileges source, the native ReplacePrivilegesRole contract, and the preserved lower-route canary.",
+    "preserved_invariant": "SYSTEM-backed post-processing does not create baseline reachability when the only recovered entry path still enforces native role-write authorization first.",
+    "result": "tested-negative",
+    "schema_version": 1,
+    "starting_authority": "Baseline Dataverse user; no privileged Dataverse role, no Entra role, and no imported Service Writer lemma.",
+    "unauthorized_end_state": "A baseline actor causes the SYSTEM post-step to write a chosen role privilege set or otherwise obtains System Administrator-equivalent authority."
+  },
+  "boundary_test": {
+    "candidate": {
+      "evidence": [
+        "test-runs/z3449-dataverse-clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure/artifacts/clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure.json",
+        "test-runs/z3279-dataverse-clonearticleprivileges-lower-route-canary/summary.json"
+      ],
+      "name": "baseline-reachable-clonearticleprivileges-direct-sa-carrier",
+      "passed": false
+    },
+    "negative_control": {
+      "evidence": [
+        "test-runs/z3449-dataverse-clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure/artifacts/clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure.json",
+        "test-runs/z3279-dataverse-clonearticleprivileges-lower-route-canary/summary.json",
+        "test-runs/z3279-dataverse-clonearticleprivileges-lower-route-canary/artifacts/clonearticleprivileges-lower-route-canary.json"
+      ],
+      "name": "stronger-lower-principal-is-denied-before-any-role-delta",
+      "passed": true
+    },
+    "positive_control": {
+      "evidence": [
+        "test-runs/z3449-dataverse-clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure/artifacts/clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure.json",
+        "not-in-package:test-runs/z3288-dataverse-retained-pluginassembly-full-source-gap-recovery/artifacts/decompiled/Microsoft.Dynamics.KnowledgeArticleFeatures.Plugins__1dc422eff6e4/Microsoft/Dynamics/KnowledgeArticleFeatures/Plugins/CloneArticlePrivileges.cs",
+        "test-runs/z3189-dataverse-clonearticleprivileges-system-role-replace-route-preflight/summary.json",
+        "test-runs/z3278-dataverse-replaceprivileges-webapi-contract-gate/summary.json",
+        "test-runs/z3279-dataverse-clonearticleprivileges-lower-route-canary/summary.json"
+      ],
+      "name": "system-post-step-and-owner-mirror-are-real",
+      "passed": true
+    },
+    "postmortem_hypothesis": "The handler looked like a direct authority carrier because it consumes caller-selected role privileges under SYSTEM, but the only recovered route is still killed by native prvWriteRole authorization before the post-step can act.",
+    "predicate": "clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure",
+    "readback": {
+      "evidence": [
+        "test-runs/z3449-dataverse-clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure/artifacts/clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure.json",
+        "not-in-package:test-runs/z3288-dataverse-retained-pluginassembly-full-source-gap-recovery/artifacts/decompiled/Microsoft.Dynamics.KnowledgeArticleFeatures.Plugins__1dc422eff6e4/Microsoft/Dynamics/KnowledgeArticleFeatures/Plugins/CloneArticlePrivileges.cs",
+        "test-runs/z3189-dataverse-clonearticleprivileges-system-role-replace-route-preflight/summary.json",
+        "test-runs/z3278-dataverse-replaceprivileges-webapi-contract-gate/summary.json",
+        "test-runs/z3279-dataverse-clonearticleprivileges-lower-route-canary/summary.json",
+        "test-runs/z3279-dataverse-clonearticleprivileges-lower-route-canary/artifacts/clonearticleprivileges-lower-route-canary.json"
+      ],
+      "name": "native-route-guard-and-role-delta-readback",
+      "verified": true
+    },
+    "schema_version": 1
+  },
+  "confidence": "high",
+  "created_at": "2026-07-16T11:53:13Z",
+  "edges": {
+    "related": [
+      "dataverse.authorization.no-lemma-direct-sa-reviewed-surface-refutation-synthesis"
+    ]
+  },
+  "evidence": [
+    "test-runs/z3449-dataverse-clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure/summary.json",
+    "test-runs/z3449-dataverse-clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure/results.md",
+    "test-runs/z3449-dataverse-clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure/artifacts/clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure.json",
+    "wiki/clonearticleprivileges-prvwriterole-gated-not-direct-sa-source-closure.md"
+  ],
+  "frontier_tier": "T2",
+  "id": "dataverse.authorization.clonearticleprivileges.prvwriterole-gated-not-direct-sa-source-closure",
+  "kill_condition": "The recovered route requires prvWriteRole before CloneArticlePrivileges can run, and the preserved lower-actor canary proves a stronger-than-baseline principal is denied before any foreign-role privilege delta commits.",
+  "kind": "boundary",
+  "label": "CloneArticlePrivileges prvWriteRole-gated not-direct-SA source closure",
+  "last_checked": "2026-07-16T11:53:13Z",
+  "next": [],
+  "next_decisive_test": "Reopen only if later source or an admitted trace proves a distinct baseline-reachable route to CloneArticlePrivileges that bypasses the native prvWriteRole gate or reaches another direct SA-bearing sink.",
+  "notes": "Z3449 closes the retained CloneArticlePrivileges direct-SA interpretation without importing the Service Writer lemma: caller-shaped RoleId/Privileges really do reach a SYSTEM ReplacePrivilegesRoleRequest post-step, but the only recovered native ReplacePrivilegesRole route is denied to the stronger lower actor at the RoleService prvWriteRole guard before any foreign-role delta commits.",
+  "parents": [
+    "dataverse.authorization"
+  ],
+  "protected_effect_distance": "1",
+  "protected_effect_type": "durable_authority",
+  "refresh_cadence": "manual",
+  "source_type": "workspace-artifact",
+  "status": "tested-negative",
+  "updated_at": "2026-07-16T11:53:13Z"
+}

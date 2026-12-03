@@ -1,0 +1,148 @@
+{
+  "summary": "A Microsoft-managed Dataverse plug-in, CloneArticlePrivileges, can be registered by an Environment Maker at PreValidation and writes the caller's requested privilege list into a security role under SYSTEM authority before authorization rejects the request. The Process Mining share handler then assigns that role to the caller. The chain takes a stock Environment Maker to System Administrator using only Microsoft-shipped code.",
+  "keyFindings": [
+    "PreValidation (stage 10) plug-in steps run before Dataverse authorization, and Environment Maker can register them.",
+    "CloneArticlePrivileges re-issues ReplacePrivilegesRole as SYSTEM, so the role is modified even though the caller's request returns 403.",
+    "The Process Mining share handler assigns the Process Mining User role by name without inspecting its current privileges.",
+    "The combination grants System Administrator with no victim interaction and no custom code upload."
+  ],
+  "entities": [
+    {
+      "id": "product:dataverse",
+      "type": "product",
+      "name": "Dataverse",
+      "description": "Power Platform data service whose security roles and plug-in pipeline are abused."
+    },
+    {
+      "id": "feature:dataverse-plugin-pipeline",
+      "type": "feature",
+      "name": "Dataverse plug-in pipeline",
+      "description": "Plug-in steps at stage 10 (PreValidation) run before security checks."
+    },
+    {
+      "id": "feature:clonearticleprivileges-plugin",
+      "type": "feature",
+      "name": "CloneArticlePrivileges plug-in",
+      "description": "Microsoft-managed plug-in that replays ReplacePrivileges as SYSTEM."
+    },
+    {
+      "id": "feature:process-mining-share",
+      "type": "feature",
+      "name": "Process Mining task share",
+      "description": "Post-operation handler that assigns the Process Mining User role to share targets as SYSTEM."
+    },
+    {
+      "id": "identity:dataverse-environment-maker",
+      "type": "identity",
+      "name": "Environment Maker",
+      "description": "Stock low-privilege role; the starting authority."
+    },
+    {
+      "id": "identity:dataverse-system-administrator",
+      "type": "identity",
+      "name": "System Administrator",
+      "description": "Highest Dataverse role; the end state."
+    },
+    {
+      "id": "permission:dataverse-prvwriterole",
+      "type": "permission",
+      "name": "prvWriteRole",
+      "description": "Privilege required to change a role's contents; the caller lacks it."
+    },
+    {
+      "id": "technique:dataverse-prevalidation-system-role-write",
+      "type": "technique",
+      "name": "PreValidation SYSTEM role write",
+      "description": "Register CloneArticlePrivileges at stage 10 so a denied ReplacePrivileges still commits as SYSTEM."
+    },
+    {
+      "id": "technique:dataverse-fixed-role-share-assignment",
+      "type": "technique",
+      "name": "Fixed-role share assignment",
+      "description": "Share a Process Mining task to have SYSTEM assign the modified role to yourself."
+    }
+  ],
+  "relations": [
+    {
+      "from": "technique:dataverse-prevalidation-system-role-write",
+      "rel": "abuses",
+      "to": "feature:clonearticleprivileges-plugin",
+      "evidence": "The plug-in issues its own ReplacePrivilegesRoleRequest through SystemUserOrganizationService."
+    },
+    {
+      "from": "technique:dataverse-prevalidation-system-role-write",
+      "rel": "abuses",
+      "to": "feature:dataverse-plugin-pipeline",
+      "evidence": "Stage 10 is documented as running before the platform's security checks."
+    },
+    {
+      "from": "technique:dataverse-prevalidation-system-role-write",
+      "rel": "requires",
+      "to": "identity:dataverse-environment-maker",
+      "evidence": "Anyone who can create sdkmessageprocessingstep rows can register steps; Environment Maker can."
+    },
+    {
+      "from": "technique:dataverse-prevalidation-system-role-write",
+      "rel": "leads-to",
+      "to": "technique:dataverse-fixed-role-share-assignment",
+      "evidence": "With the role modified, sharing a task assigns it to the caller."
+    },
+    {
+      "from": "technique:dataverse-fixed-role-share-assignment",
+      "rel": "abuses",
+      "to": "feature:process-mining-share",
+      "evidence": "The handler assigns the Process Mining User role by name; it does not inspect what the role contains."
+    },
+    {
+      "from": "technique:dataverse-fixed-role-share-assignment",
+      "rel": "yields",
+      "to": "identity:dataverse-system-administrator",
+      "evidence": "With administrator-equivalent privileges the user assigns itself the real System Administrator role."
+    },
+    {
+      "from": "feature:dataverse-plugin-pipeline",
+      "rel": "part-of",
+      "to": "product:dataverse",
+      "evidence": "Dataverse lets code run while a request is processed."
+    },
+    {
+      "from": "technique:dataverse-prevalidation-system-role-write",
+      "rel": "targets",
+      "to": "product:dataverse",
+      "evidence": "Starting authority Environment Maker, end state System Administrator."
+    }
+  ],
+  "attackPaths": [
+    {
+      "name": "Environment Maker to System Administrator",
+      "prerequisites": [
+        "Environment Maker role in a Dataverse environment"
+      ],
+      "steps": [
+        "Register CloneArticlePrivileges as a stage-10 step on ReplacePrivilegesRole",
+        "Send ReplacePrivilegesRole for Process Mining User with an administrator-equivalent privilege list; receive 403, role is modified anyway",
+        "Share a Process Mining task with yourself; the handler assigns Process Mining User as SYSTEM",
+        "Assign yourself System Administrator"
+      ],
+      "outcome": "System Administrator in the environment",
+      "mitre": [
+        {
+          "id": "T1548",
+          "inferred": true
+        }
+      ]
+    }
+  ],
+  "detections": [
+    "Audit sdkmessageprocessingstep creation naming Microsoft-managed plug-in types at stage 10.",
+    "Alert on privilege changes to built-in roles such as Process Mining User."
+  ],
+  "mitigations": [
+    "Restrict plug-in step registration to administrators.",
+    "Have share handlers verify role contents or assign least-privilege roles by id."
+  ],
+  "status": [
+    "Reported to MSRC 2026-07-20 (case 128567); assessed Moderate, below servicing threshold; closed without a fix 2026-08-11. Not retested since."
+  ],
+  "resources": []
+}

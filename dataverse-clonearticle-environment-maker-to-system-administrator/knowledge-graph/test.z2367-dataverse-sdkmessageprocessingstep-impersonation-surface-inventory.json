@@ -1,0 +1,127 @@
+{
+  "_neighbor_edges": [
+    {
+      "relation": "parent",
+      "source": "dataverse.authorization.executable-metadata.sdkmessageprocessingstep-impersonatinguserid-current-org",
+      "target": "test.z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory"
+    },
+    {
+      "relation": "tests",
+      "source": "test.z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory",
+      "target": "dataverse.authorization.executable-metadata.sdkmessageprocessingstep-impersonatinguserid-current-org"
+    }
+  ],
+  "active_lane": "dataverse-sdkmessageprocessingstep-impersonation",
+  "allowed_next_test_kind": "exhaustion",
+  "blocker_class": "dedicated-impersonation-guard-only-on-systemadministrator-systemcustomizer",
+  "boundary_test": {
+    "active_lane": "dataverse-sdkmessageprocessingstep-impersonation",
+    "boundary": "A lower Dataverse role should not be able to change the effective user for server-side plug-in execution through `sdkmessageprocessingstep.impersonatinguserid` unless it satisfies the dedicated impersonation guard.",
+    "classification": "tested-negative-special-guard-separates-ordinary-step-writers",
+    "contract_id": "dataverse.authorization.executable-metadata.sdkmessageprocessingstep-impersonatinguserid-current-org",
+    "crossing_status": "not-crossed",
+    "documented_model": "Microsoft documents that `SdkMessageProcessingStep.ImpersonatingUserId` selects the runtime user for a plug-in step, and that changing it requires System Administrator, System Customizer, or a role containing `prvSetImpersonatingUserIdOnSdkMessageProcessingStep`.",
+    "evidence": [
+      "not-in-package:test-runs/z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory/summary.json",
+      "not-in-package:test-runs/z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory/results.md",
+      "not-in-package:test-runs/z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory/report.md"
+    ],
+    "expected_fail_phase": "resolved-not-authorized",
+    "expected_security_model": "Ordinary step row write authority should remain insufficient to change the runtime identity selector without the dedicated impersonation privilege.",
+    "frontier_delta": "Separates ordinary sdkmessageprocessingstep write authority from the dedicated runtime-user selector privilege and confirms that the current org has no clean unmanaged-assembly fixture for one later canary.",
+    "kill_condition": "The dedicated selector privilege collapses only to already-known high-authority roles, or the org exposes no step backed by an unmanaged plug-in assembly.",
+    "minimal_positive_control": "The query human must resolve through WhoAmI, the dedicated privilege must be visible in the org privilege inventory, and the known applicationid writer role set must still resolve before any later canary is considered.",
+    "mutation_axis": "None. Read-only split between ordinary step write authority, the dedicated impersonation selector privilege, and current-org unmanaged assembly-backed fixture availability.",
+    "negative_control": "No plug-in step, plug-in type, plug-in assembly, or impersonating user field is created, updated, or deleted in this packet.",
+    "observed_phase": "committed-readback",
+    "observed_result": {
+      "attributeMetadata": {
+        "canBeSecuredForCreate": false,
+        "canBeSecuredForRead": false,
+        "canBeSecuredForUpdate": false,
+        "isSecured": false,
+        "isValidForCreate": true,
+        "isValidForRead": true,
+        "isValidForUpdate": true,
+        "logicalName": "impersonatinguserid",
+        "metadataId": "00000000-0000-0000-0000-000000000001",
+        "schemaName": "ImpersonatingUserId"
+      },
+      "guardRoleNames": [
+        "System Administrator",
+        "System Customizer"
+      ],
+      "interpretation": "The org has ordinary step writers without the dedicated impersonation privilege, but no new lower-role carrier for the dedicated selector itself; the documented guard remains the differentiator.",
+      "nonNullImpersonatingRowCount": 0,
+      "novelGuardRoleNames": [],
+      "queryUserInterestingPrivileges": [
+        "prvCreateSdkMessageProcessingStep",
+        "prvDeleteSdkMessageProcessingStep",
+        "prvReadAsyncOperation",
+        "prvReadPluginAssembly",
+        "prvReadPluginType",
+        "prvReadSdkMessageProcessingStep",
+        "prvReadServiceEndpoint",
+        "prvReadUser",
+        "prvWriteSdkMessageProcessingStep"
+      ],
+      "queryUserRoleNames": [
+        "Approvals User",
+        "Basic User",
+        "Environment Maker"
+      ],
+      "stepPageCapped": true,
+      "stepRowCount": 5000,
+      "stepWriteRoleNames": [
+        "Environment Maker",
+        "Service Writer",
+        "System Administrator"
+      ],
+      "unmanagedAssemblyBackedStepCount": 0,
+      "unmanagedPluginTypeBackedStepCount": 9,
+      "unmanagedStepRowCount": 3846,
+      "writerWithoutGuardRoleNames": [
+        "Environment Maker",
+        "Service Writer"
+      ]
+    },
+    "positive_control": "The query human must resolve through WhoAmI, the dedicated privilege must be visible in the org privilege inventory, and the known applicationid writer role set must still resolve before any later canary is considered.",
+    "postmortem_hypothesis": "The documented dedicated selector privilege remains the differentiator in this org: ordinary step writers exist, but only System Administrator and System Customizer carry the runtime-user selector and no clean unmanaged assembly-backed step fixture is visible.",
+    "priority_reason": "This is the smallest exact split for a raw table field that could otherwise have created wrong-principal server-side execution.",
+    "readback_or_commit_check": "Preserve attribute metadata, role-privilege intersections, step population counts, plug-in type and assembly backing, and the absence of non-null impersonatinguserid rows.",
+    "success_condition": "A role outside the known applicationid writer set carries the dedicated selector privilege and the current org exposes a step backed by an unmanaged plug-in assembly."
+  },
+  "confidence": "high",
+  "created_at": "2026-06-27T02:46:47Z",
+  "edges": {
+    "tests": [
+      "dataverse.authorization.executable-metadata.sdkmessageprocessingstep-impersonatinguserid-current-org"
+    ]
+  },
+  "evidence": [
+    "not-in-package:test-runs/z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory/boundary.json",
+    "not-in-package:test-runs/z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory/boundary-test.json",
+    "not-in-package:test-runs/z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory/summary.json",
+    "not-in-package:test-runs/z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory/results.md",
+    "not-in-package:test-runs/z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory/report.md",
+    "wiki/sdkmessageprocessingstep-impersonation-guard-results.md"
+  ],
+  "frontier_tier": "T2",
+  "id": "test.z2367-dataverse-sdkmessageprocessingstep-impersonation-surface-inventory",
+  "kill_condition": "Preserve Z2367 as the current-org negative; do not rerun it without a new lower-role selector carrier or clean unmanaged assembly-backed step fixture.",
+  "kind": "artifact",
+  "label": "Z2367 Dataverse sdkmessageprocessingstep impersonation surface inventory",
+  "next": [
+    "Preserve Z2367 as the current-org negative for plug-in step impersonation."
+  ],
+  "next_decisive_test": "No further live test is justified for this artifact without a new lower-role selector carrier or clean unmanaged assembly-backed step fixture.",
+  "notes": "Read-only Z2367 inventory. No plug-in step, type, assembly, or impersonating user field changed.",
+  "parents": [
+    "dataverse.authorization.executable-metadata.sdkmessageprocessingstep-impersonatinguserid-current-org"
+  ],
+  "protected_effect_distance": "3+",
+  "protected_effect_type": "runtime_action",
+  "same_postmortem_count": 1,
+  "status": "tested-negative",
+  "updated_at": "2026-06-27T02:48:59Z"
+}

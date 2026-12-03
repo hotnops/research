@@ -1,0 +1,35 @@
+{
+  "slug": "dataverse-clonearticle-environment-maker-to-system-administrator",
+  "title": "The 403 That Lied: Environment Maker to System Administrator in Dataverse",
+  "summary": "A Microsoft-managed Dataverse plug-in (CloneArticlePrivileges) runs at PreValidation, before authorization, and writes the caller's privilege list into a security role as SYSTEM. A second Microsoft-shipped handler (Process Mining share) then assigns that role to the caller. Together they take a stock Environment Maker to System Administrator with no victim, no credential theft, and no uploaded code.",
+  "date": "2026-07-20",
+  "vendor": "Microsoft",
+  "products": [
+    "Dataverse",
+    "Power Platform",
+    "Power Automate Process Mining"
+  ],
+  "start_authority": "Environment Maker",
+  "end_state": "System Administrator",
+  "tags": [
+    "dataverse",
+    "power-platform",
+    "privesc",
+    "plugins"
+  ],
+  "status": "disclosed",
+  "disclosure": {
+    "program": "MSRC",
+    "case": "128567",
+    "reported": "2026-07-20",
+    "closed": "2026-08-11",
+    "outcome": "wont-fix",
+    "note": "Assessed Moderate severity on 2026-08-04, below Microsoft's threshold for immediate servicing; closed without a fix. Observed 2026-07-20; not retested since."
+  },
+  "blog": {
+    "hero": "assets/clonearticle-privesc-sequence/clonearticle-privesc-sequence.png"
+  },
+  "public_ids": [
+    "30d95775-a8af-4bb6-a63e-580c231de152"
+  ]
+}
