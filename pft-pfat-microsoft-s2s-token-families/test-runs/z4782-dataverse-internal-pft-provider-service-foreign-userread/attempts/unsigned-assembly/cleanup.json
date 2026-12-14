@@ -1,0 +1,71 @@
+{
+  "cleanup_complete": true,
+  "items": [
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 689.82,
+        "headers": {
+          "Date": "Fri, 31 Jul 2026 21:05:47 GMT",
+          "client-request-id": "00000000-0000-0000-0000-0000000002bd",
+          "request-id": "00000000-0000-0000-0000-0000000002bd"
+        },
+        "label": "source_session_tap_cleanup_delete_tap",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002be"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:05:47Z",
+      "kind": "graph-existing-user-one-time-tap",
+      "metadata": {
+        "one_time": true,
+        "user_id": "00000000-0000-0000-0000-000000000034"
+      },
+      "registered_at": "2026-07-31T21:04:47Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002be",
+      "status": "verified",
+      "verification": {
+        "poll_attempts": 1,
+        "response": {
+          "body": {
+            "error": {
+              "code": "resourceNotFound",
+              "innerError": {
+                "client-request-id": "00000000-0000-0000-0000-0000000002bf",
+                "date": "2026-07-31T21:05:48",
+                "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002be]",
+                "request-id": "00000000-0000-0000-0000-0000000002bf"
+              },
+              "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002be]"
+            }
+          },
+          "classification": "not_found",
+          "elapsed_ms": 306.91,
+          "headers": {
+            "Content-Type": "application/json",
+            "Date": "Fri, 31 Jul 2026 21:05:47 GMT",
+            "client-request-id": "00000000-0000-0000-0000-0000000002bf",
+            "request-id": "00000000-0000-0000-0000-0000000002bf"
+          },
+          "label": "source_session_tap_cleanup_verify_tap_absent_1",
+          "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002be]",
+          "method": "GET",
+          "status": 404,
+          "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002be"
+        }
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:05:48Z"
+    }
+  ],
+  "not_required_reason": "",
+  "required": true,
+  "residual_state": [],
+  "schema_version": 1,
+  "updated_at": "2026-07-31T21:05:48Z",
+  "verified": true
+}

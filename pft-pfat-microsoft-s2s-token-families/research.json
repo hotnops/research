@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/research.schema.json",
+  "slug": "pft-pfat-microsoft-s2s-token-families",
+  "title": "PFT, PFAT, and Microsoft's MSAuth1.0 token zoo",
+  "summary": "A reference package on the token families Microsoft first-party services use to call each other: Protected Forwarded Tokens (PFT) and their hashed-nonce signature transform, the MSAuth1.0 PFAT composite header, the AT_POP proof-of-possession transport, the PFT-to-OBO exchange, and the older unsigned app_asserted_user_v1 wrapper. Built from public documentation, two Microsoft patents, public SDK source, recovered S2S library behavior, and controlled tests in owned tenants. Descriptive only: no vulnerability is claimed or disclosed.",
+  "date": "2026-08-06",
+  "vendor": "Microsoft",
+  "products": [
+    "Microsoft Entra ID",
+    "Microsoft.IdentityModel.S2S",
+    "Power Automate",
+    "Microsoft Graph",
+    "Exchange Online",
+    "Dataverse"
+  ],
+  "tags": [
+    "tokens",
+    "s2s",
+    "entra-id",
+    "power-platform",
+    "reference"
+  ],
+  "status": "published",
+  "published": "2026-12-10",
+  "blog": {
+    "page": "README.md",
+    "post": "POST.md",
+    "assets": "assets"
+  },
+  "graph": {
+    "kg": "kg.json"
+  },
+  "public_ids": []
+}

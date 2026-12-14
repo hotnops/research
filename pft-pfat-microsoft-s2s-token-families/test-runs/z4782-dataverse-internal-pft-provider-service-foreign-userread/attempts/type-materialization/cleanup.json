@@ -1,0 +1,112 @@
+{
+  "cleanup_complete": true,
+  "items": [
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 699.28,
+        "headers": {
+          "Date": "Fri, 31 Jul 2026 21:14:26 GMT",
+          "client-request-id": "00000000-0000-0000-0000-0000000002af",
+          "request-id": "00000000-0000-0000-0000-0000000002af"
+        },
+        "label": "source_session_tap_1_cleanup_delete_tap",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002b0"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:14:26Z",
+      "kind": "graph-existing-user-one-time-tap",
+      "metadata": {
+        "one_time": true,
+        "user_id": "00000000-0000-0000-0000-000000000034"
+      },
+      "registered_at": "2026-07-31T21:14:07Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002b0",
+      "status": "verified",
+      "verification": {
+        "poll_attempts": 1,
+        "response": {
+          "body": {
+            "error": {
+              "code": "resourceNotFound",
+              "innerError": {
+                "client-request-id": "00000000-0000-0000-0000-0000000002b1",
+                "date": "2026-07-31T21:14:27",
+                "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002b0]",
+                "request-id": "00000000-0000-0000-0000-0000000002b1"
+              },
+              "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002b0]"
+            }
+          },
+          "classification": "not_found",
+          "elapsed_ms": 252.98,
+          "headers": {
+            "Content-Type": "application/json",
+            "Date": "Fri, 31 Jul 2026 21:14:27 GMT",
+            "client-request-id": "00000000-0000-0000-0000-0000000002b1",
+            "request-id": "00000000-0000-0000-0000-0000000002b1"
+          },
+          "label": "source_session_tap_1_cleanup_verify_tap_absent_1",
+          "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002b0]",
+          "method": "GET",
+          "status": 404,
+          "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002b0"
+        }
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:14:27Z"
+    },
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 1123.54,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Fri, 31 Jul 2026 21:14:37 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002b2"
+        },
+        "label": "cleanup_delete_pluginassemblies",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/pluginassemblies(00000000-0000-0000-0000-0000000002b3)"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:14:36Z",
+      "kind": "pluginassemblies",
+      "metadata": {},
+      "registered_at": "2026-07-31T21:14:30Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002b3",
+      "status": "verified",
+      "verification": {
+        "classification": "not_found",
+        "elapsed_ms": 442.32,
+        "headers": {
+          "Content-Type": "application/json; odata.metadata=minimal",
+          "Date": "Fri, 31 Jul 2026 21:14:37 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002b4"
+        },
+        "label": "cleanup_verify_pluginassemblies",
+        "message": "Entity 'pluginassembly' With Id = 00000000-0000-0000-0000-0000000002b3 Does Not Exist",
+        "method": "GET",
+        "status": 404,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/pluginassemblies(00000000-0000-0000-0000-0000000002b3)?%24select=createdon"
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:14:37Z"
+    }
+  ],
+  "not_required_reason": "",
+  "required": true,
+  "residual_state": [],
+  "schema_version": 1,
+  "updated_at": "2026-07-31T21:14:37Z",
+  "verified": true
+}

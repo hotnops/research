@@ -1,0 +1,276 @@
+{
+  "cleanup_complete": true,
+  "items": [
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 739.52,
+        "headers": {
+          "Date": "Fri, 31 Jul 2026 21:15:17 GMT",
+          "client-request-id": "00000000-0000-0000-0000-0000000002c3",
+          "request-id": "00000000-0000-0000-0000-0000000002c3"
+        },
+        "label": "source_session_tap_1_cleanup_delete_tap",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002c4"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:15:17Z",
+      "kind": "graph-existing-user-one-time-tap",
+      "metadata": {
+        "one_time": true,
+        "user_id": "00000000-0000-0000-0000-000000000034"
+      },
+      "registered_at": "2026-07-31T21:14:59Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002c4",
+      "status": "verified",
+      "verification": {
+        "poll_attempts": 1,
+        "response": {
+          "body": {
+            "error": {
+              "code": "resourceNotFound",
+              "innerError": {
+                "client-request-id": "00000000-0000-0000-0000-0000000002c5",
+                "date": "2026-07-31T21:15:18",
+                "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002c4]",
+                "request-id": "00000000-0000-0000-0000-0000000002c5"
+              },
+              "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002c4]"
+            }
+          },
+          "classification": "not_found",
+          "elapsed_ms": 270.7,
+          "headers": {
+            "Content-Type": "application/json",
+            "Date": "Fri, 31 Jul 2026 21:15:17 GMT",
+            "client-request-id": "00000000-0000-0000-0000-0000000002c5",
+            "request-id": "00000000-0000-0000-0000-0000000002c5"
+          },
+          "label": "source_session_tap_1_cleanup_verify_tap_absent_1",
+          "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002c4]",
+          "method": "GET",
+          "status": 404,
+          "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002c4"
+        }
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:15:18Z"
+    },
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 656.86,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Fri, 31 Jul 2026 21:15:40 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002c6"
+        },
+        "label": "cleanup_delete_pluginassemblies",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/pluginassemblies(00000000-0000-0000-0000-0000000002c7)"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:15:40Z",
+      "kind": "pluginassemblies",
+      "metadata": {},
+      "registered_at": "2026-07-31T21:15:20Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002c7",
+      "status": "verified",
+      "verification": {
+        "classification": "not_found",
+        "elapsed_ms": 383.16,
+        "headers": {
+          "Content-Type": "application/json; odata.metadata=minimal",
+          "Date": "Fri, 31 Jul 2026 21:15:41 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002c8"
+        },
+        "label": "cleanup_verify_pluginassemblies",
+        "message": "Entity 'pluginassembly' With Id = 00000000-0000-0000-0000-0000000002c7 Does Not Exist",
+        "method": "GET",
+        "status": 404,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/pluginassemblies(00000000-0000-0000-0000-0000000002c7)?%24select=createdon"
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:15:41Z"
+    },
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 768.68,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Fri, 31 Jul 2026 21:15:39 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002c9"
+        },
+        "label": "cleanup_delete_plugintypes",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/plugintypes(00000000-0000-0000-0000-0000000002ca)"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:15:39Z",
+      "kind": "plugintypes",
+      "metadata": {},
+      "registered_at": "2026-07-31T21:15:27Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002ca",
+      "status": "verified",
+      "verification": {
+        "classification": "not_found",
+        "elapsed_ms": 372.14,
+        "headers": {
+          "Content-Type": "application/json; odata.metadata=minimal",
+          "Date": "Fri, 31 Jul 2026 21:15:39 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002cb"
+        },
+        "label": "cleanup_verify_plugintypes",
+        "message": "Entity 'plugintype' With Id = 00000000-0000-0000-0000-0000000002ca Does Not Exist",
+        "method": "GET",
+        "status": 404,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/plugintypes(00000000-0000-0000-0000-0000000002ca)?%24select=createdon"
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:15:40Z"
+    },
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 2391.92,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Fri, 31 Jul 2026 21:15:38 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002cc"
+        },
+        "label": "cleanup_delete_customapis",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/customapis(00000000-0000-0000-0000-0000000002cd)"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:15:36Z",
+      "kind": "customapis",
+      "metadata": {},
+      "registered_at": "2026-07-31T21:15:31Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002cd",
+      "status": "verified",
+      "verification": {
+        "classification": "not_found",
+        "elapsed_ms": 377.82,
+        "headers": {
+          "Content-Type": "application/json; odata.metadata=minimal",
+          "Date": "Fri, 31 Jul 2026 21:15:38 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002ce"
+        },
+        "label": "cleanup_verify_customapis",
+        "message": "Entity 'customapi' With Id = 00000000-0000-0000-0000-0000000002cd Does Not Exist",
+        "method": "GET",
+        "status": 404,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/customapis(00000000-0000-0000-0000-0000000002cd)?%24select=createdon"
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:15:39Z"
+    },
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 972.51,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Fri, 31 Jul 2026 21:15:35 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002cf"
+        },
+        "label": "cleanup_delete_customapiresponseproperties",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/customapiresponseproperties(00000000-0000-0000-0000-0000000002d0)"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:15:35Z",
+      "kind": "customapiresponseproperties",
+      "metadata": {},
+      "registered_at": "2026-07-31T21:15:32Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002d0",
+      "status": "verified",
+      "verification": {
+        "classification": "not_found",
+        "elapsed_ms": 403.3,
+        "headers": {
+          "Content-Type": "application/json; odata.metadata=minimal",
+          "Date": "Fri, 31 Jul 2026 21:15:36 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002d1"
+        },
+        "label": "cleanup_verify_customapiresponseproperties",
+        "message": "Entity 'customapiresponseproperty' With Id = 00000000-0000-0000-0000-0000000002d0 Does Not Exist",
+        "method": "GET",
+        "status": 404,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/customapiresponseproperties(00000000-0000-0000-0000-0000000002d0)?%24select=createdon"
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:15:36Z"
+    },
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 939.91,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Fri, 31 Jul 2026 21:15:34 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002d2"
+        },
+        "label": "cleanup_delete_sdkmessageprocessingsteps",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/sdkmessageprocessingsteps(00000000-0000-0000-0000-0000000002d3)"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:15:33Z",
+      "kind": "sdkmessageprocessingsteps",
+      "metadata": {},
+      "registered_at": "2026-07-31T21:15:33Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002d3",
+      "status": "verified",
+      "verification": {
+        "classification": "not_found",
+        "elapsed_ms": 368.97,
+        "headers": {
+          "Content-Type": "application/json; odata.metadata=minimal",
+          "Date": "Fri, 31 Jul 2026 21:15:34 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002d4"
+        },
+        "label": "cleanup_verify_sdkmessageprocessingsteps",
+        "message": "Entity 'sdkmessageprocessingstep' With Id = 00000000-0000-0000-0000-0000000002d3 Does Not Exist",
+        "method": "GET",
+        "status": 404,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/sdkmessageprocessingsteps(00000000-0000-0000-0000-0000000002d3)?%24select=createdon"
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:15:35Z"
+    }
+  ],
+  "not_required_reason": "",
+  "required": true,
+  "residual_state": [],
+  "schema_version": 1,
+  "updated_at": "2026-07-31T21:15:41Z",
+  "verified": true
+}

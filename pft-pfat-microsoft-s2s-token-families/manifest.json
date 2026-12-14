@@ -1,0 +1,200 @@
+{
+  "slug": "pft-pfat-microsoft-s2s-token-families",
+  "files": [
+    {
+      "path": "POST.md",
+      "sha256": "8f15a94a485585bee323b6de0190a6c311297aea05d647a07b4d00293133dd63",
+      "source": "authored"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d46be15651bd140ff833dd8a819ebf13c3e15f951cb855ac8168eed3cf5d48e6",
+      "source": "authored"
+    },
+    {
+      "path": "kg.json",
+      "sha256": "8884466b0afcbc4b410f651934920dbee7121e63ea14cc21b826efb8887f2436",
+      "source": "authored"
+    },
+    {
+      "path": "reference/capture-record-template.md",
+      "sha256": "a0d2979a991234699938c10cf153cb73777e8c58e7df2317c7a132c3363fd0d8",
+      "source": "authored"
+    },
+    {
+      "path": "reference/sources.md",
+      "sha256": "31f96bd61318ede0354daa310d7a9372a71cb45a07575c8c467929a722c440db",
+      "source": "authored"
+    },
+    {
+      "path": "research.json",
+      "sha256": "337b36d12dad1d1045f44237e9c15089ec5e7e3de3ebe21ccaef6ff1cf30c15a",
+      "source": "authored"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/artifacts/device-code-browser-1.json",
+      "sha256": "f0a500afd27e1fa4f4735d5d49ca9ff12b77f918797ed24e1fdfe0de99cf9d87",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/actor-no-membership/cleanup.json",
+      "sha256": "e322d0cac02913a9b05af4e3ddf13e4f4bc728852913a338ea328c94f270f554",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/actor-no-membership/results.md",
+      "sha256": "ca0e28f383b17f0dbcc7e21c7b55aab090434697ec6c3118682f0ee6ccffe932",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/actor-no-membership/summary.json",
+      "sha256": "eac8973c84f35ba453a818311dbef5d91f76da27ceb32605095ed9e44ff083d7",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/delegated-refresh-miss/cleanup.json",
+      "sha256": "9f739c1942d2c41e666078a4cde59cc53ec4d34c83884013bffbb903190f7353",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/delegated-refresh-miss/results.md",
+      "sha256": "1b8b5f8506c58901fb7a1ac972360a884f51126e9d9385f2cd0e1a109d837cc8",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/delegated-refresh-miss/summary.json",
+      "sha256": "52281815a5477cd68affc295f282633178f60494b63e45452a2f4fc8c87c5f89",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/initial-harness-error/cleanup.json",
+      "sha256": "86160532f9b0d032a3352d23a4b66f51a4ef123e1714739e9319418d5cc7a7bd",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/initial-harness-error/results.md",
+      "sha256": "6926b25fc02d8786d855bc56fd82de72f34f88359b0e327b84a0d5bbab6ded33",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/initial-harness-error/summary.json",
+      "sha256": "9b6c7941dea44c438703a21438ed51599218001eaf11799c14988d2d4d961770",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/source-app-whoami-control/cleanup.json",
+      "sha256": "28284f2cf6eb8313aedca9620ac2a501f953772802ad50c7e20b64c6ff8615d7",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/source-app-whoami-control/results.md",
+      "sha256": "ca0e28f383b17f0dbcc7e21c7b55aab090434697ec6c3118682f0ee6ccffe932",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/source-app-whoami-control/summary.json",
+      "sha256": "1abec3b5d023087082ed69c2603e750ad68e265ea96da6bcaac9fefdd6321d28",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/transport-constructor-error/cleanup.json",
+      "sha256": "858cd060601c4253bf06030fb526a2355083143557f959addbc51d5484c85342",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/transport-constructor-error/results.md",
+      "sha256": "dff75076c732e4fbfdcbc083cf2a78de26ad67522f2745331f0a72bbbc102178",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/transport-constructor-error/summary.json",
+      "sha256": "6eab43d9e59e7eb7634dd105c7c0e5b9c2bc4f45cfb237e54dd811f537ff201e",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/type-materialization/cleanup.json",
+      "sha256": "b189958c813802cf0bf933f6397f7d274c962be4cf85c570b4524e4f42896224",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/type-materialization/results.md",
+      "sha256": "9d7d01d11167a908f5ff315a76cd74e9e454942f5b6125c2fedce04416427690",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/type-materialization/summary.json",
+      "sha256": "adddab259432a2c0aaed3e1a56423820c608f2ff8c131049e5983b2d54ae2b41",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/unsigned-assembly/cleanup.json",
+      "sha256": "77ce4248016d31013eb302b883f50d5c8e93f5682e515ccce6287757035f7598",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/unsigned-assembly/results.md",
+      "sha256": "61a83b0338484774b11857ddc04c127ae1fbb03c7ea12afd5619c8f2b252889c",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/attempts/unsigned-assembly/summary.json",
+      "sha256": "925422779b410d488f6ed0f0a4657b5eed716774bef07e8d0a70ed59a5b72032",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/cleanup.json",
+      "sha256": "358bde50f768c4abceb6ef4f1d4c8f6448fe7421b85df84482e3a36ca4c2ad25",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/results.md",
+      "sha256": "379082e7c455dc62df3a44694ba696dcd8612fa142f946cddc1bafbe43c73f85",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/summary.json",
+      "sha256": "639506e4b8037cf3f084fa7786970566996a31fe9166fa74d1d89d53f9a5f14b",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/cleanup.json",
+      "sha256": "1a086ecba300ad043b78d5fd0c94d9d04110c7e4eb080eafad80ea1ff68adbff",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/results.md",
+      "sha256": "73ec91eae9a7d765d12f007137b3dba451f6f7166c409ab322e6a76607816b45",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/summary.json",
+      "sha256": "ea31a894cdea6907d31db044160b1ef509a7c4f5b96e2bdafab2082df57840cb",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z5068-pfat-agentid-userfic-correlated-pair/cleanup.json",
+      "sha256": "6a453f4babb2c039d913f9b2939f7027cb2c7c246aeb6c074153be1af6bfa467",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z5068-pfat-agentid-userfic-correlated-pair/results.md",
+      "sha256": "92f758bfef3c688e20e296205a8e48d3a99130670a2da1e97005c58e18564233",
+      "source": "test-runs"
+    },
+    {
+      "path": "test-runs/z5068-pfat-agentid-userfic-correlated-pair/summary.json",
+      "sha256": "f8393980c42b2e86e26434078680722f0df49ef8e8f4d0f64f708fb2e30bc80f",
+      "source": "test-runs"
+    }
+  ],
+  "withheld": [
+    "RELEASE.md",
+    "exploit",
+    "knowledge-graph",
+    "report",
+    "sanitization-report.md",
+    "test-runs/*/logs",
+    "test-runs/*/run.py",
+    "test-runs/z4782-*/plugin"
+  ]
+}

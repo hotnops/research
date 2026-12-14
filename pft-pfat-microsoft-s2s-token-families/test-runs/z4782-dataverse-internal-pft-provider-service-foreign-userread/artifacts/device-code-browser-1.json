@@ -1,0 +1,42 @@
+{
+  "bodyText": "Microsoft Azure Cross-platform Command Line Interface\n\nYou have signed in to the Microsoft Azure Cross-platform Command Line Interface application on your device. You may now close this window.\n\n\n\nTerms of use Privacy & cookies ...",
+  "finalUrl": "https://login.microsoftonline.com/appverify",
+  "phase": "complete",
+  "postAuth": null,
+  "signedIn": true,
+  "steps": [
+    {
+      "action": "goto-verification-uri"
+    },
+    {
+      "action": "fill-user-code",
+      "selector": "input[name=\"otc\"]"
+    },
+    {
+      "action": "submit-user-code",
+      "selector": "input[type=\"submit\"]"
+    },
+    {
+      "action": "fill-username",
+      "selector": "input[type=\"email\"]"
+    },
+    {
+      "action": "submit-username",
+      "selector": "input[type=\"submit\"]"
+    },
+    {
+      "action": "fill-password-or-tap",
+      "selector": "input[type=\"password\"]"
+    },
+    {
+      "action": "submit-password-or-tap",
+      "selector": "input[type=\"submit\"]"
+    },
+    {
+      "action": "common-click",
+      "pattern": "/Continue/i",
+      "role": "button"
+    }
+  ],
+  "title": "Sign in to your account"
+}

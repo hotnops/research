@@ -1,0 +1,320 @@
+{
+  "summary": "A reference post mapping the token families Microsoft first-party services use to call each other: Protected Forwarded Tokens (PFT), the MSAuth1.0 PFAT composite header that pairs a PFT with an app-only actor token, the AT_POP proof-of-possession transport, the PFT-to-OBO exchange, and the older unsigned app_asserted_user_v1 wrapper. It explains the PFT nonce transform, where the family is publicly confirmed (Power Automate actionable messages, Agent 365 observability, Exchange cross-cloud free/busy), the chronology from a 2019 Dynamics DLL and patents to 2026 docs, how to classify a captured token, and a five-layer trust model. No vulnerability is disclosed.",
+  "keyFindings": [
+    "A Protected Forwarded Token (PFT) is identified solely by a 'nonce' field in the JWT header; its signature covers a header in which that nonce has been hashed, so a receiver must rehash the visible nonce before verifying.",
+    "PFAT is the MSAuth1.0 header `actortoken=\"Bearer <app-token>\",accesstoken=\"Bearer <pft>\",type=\"PFAT\"`; the receiver validates both tokens, requires the access leg to be a PFT, rejects app_asserted_* tokens, and correlates the tenants.",
+    "The PFT nonce is not a freshness challenge: it travels with the token and reconstructs deterministically, so a bare PFT or PFAT pair is replayable within its lifetime unless a product adds proof of possession.",
+    "AT_POP is a separate MSAuth1.0 transport in which the forwarder signs a JWS containing the actor token, the PFT, a timestamp, method and path/query hashes with a local key whose public half Entra placed in the actor token's cnf claim (patent US11121873B2).",
+    "A PFT plus actor token can be exchanged at Entra for a fresh bearer using assertion and sub_assertion; Microsoft.Identity.Web 2.10.0 (May 2023) exposes the sender side, and Entra gates the exchange on per-application accepted-audience and preceding-app lists (AADSTS500304 otherwise).",
+    "app_asserted_user_v1 is the older S2S family: an unsigned outer JWT asserting user, tenant and scopes with a signed app token embedded as actortoken; it ships in Dynamics 365 9.0 on-premises (2019), Exchange Server SE and SharePoint Server, and the current S2S library supports it alongside PFT/PFAT.",
+    "Public documentation confirms PFT/PFAT use in Power Automate actionable messages (AadPfatToken, PFT + POP), Agent 365 direct OpenTelemetry delegated routes (MSAuth1.0 PFAT), and Microsoft 365 cross-cloud Availability Address Space (PFT).",
+    "Token family classification lives in the HTTP scheme and the wire JWT header, not in payload claims; a capture that preserves only decoded claims cannot distinguish an ordinary bearer from a bearer-transported PFT."
+  ],
+  "entities": [
+    {
+      "id": "artifact:protected-forwarded-token",
+      "type": "artifact",
+      "name": "Protected Forwarded Token (PFT)",
+      "description": "Entra JWT with a header nonce whose signature is computed over a hashed-nonce header; the forwarded subject token in Microsoft S2S flows."
+    },
+    {
+      "id": "api:msauth1-pfat",
+      "type": "api",
+      "name": "MSAuth1.0 PFAT header",
+      "description": "Composite Authorization header carrying an app-only actor token and a PFT access token."
+    },
+    {
+      "id": "api:msauth1-at-pop",
+      "type": "api",
+      "name": "MSAuth1.0 AT_POP",
+      "description": "Proof-of-possession transport wrapping actor token and PFT in a JWS signed with the forwarder's cnf key."
+    },
+    {
+      "id": "api:pft-obo-exchange",
+      "type": "api",
+      "name": "PFT-to-OBO exchange",
+      "description": "Entra token-endpoint request with assertion=<pft> and sub_assertion=<actor token> that yields a fresh downstream bearer."
+    },
+    {
+      "id": "artifact:app-asserted-user-v1",
+      "type": "artifact",
+      "name": "app_asserted_user_v1",
+      "description": "Older Microsoft S2S profile: unsigned outer JWT asserting a user with a signed app token embedded as actortoken."
+    },
+    {
+      "id": "artifact:actor-token",
+      "type": "artifact",
+      "name": "Actor token",
+      "description": "App-only Entra token representing the forwarding service in PFAT, AT_POP and PFT-OBO flows."
+    },
+    {
+      "id": "artifact:xms-pftexp-claim",
+      "type": "artifact",
+      "name": "xms_pftexp claim",
+      "description": "Optional extended-expiry payload claim honored only by PFT- and CDT-aware validators after ordinary exp has elapsed."
+    },
+    {
+      "id": "feature:pft-nonce-transform",
+      "type": "feature",
+      "name": "PFT nonce transform",
+      "description": "Sign over nonce=H(n), transmit nonce=n; validators rehash before verifying. The defining PFT behavior."
+    },
+    {
+      "id": "tool:microsoft-identitymodel-s2s",
+      "type": "tool",
+      "name": "Microsoft.IdentityModel.S2S",
+      "description": "Microsoft's internal service-to-service authentication library implementing PFT creation, PFAT parsing, bearer PFT, AT_POP and PFT-OBO."
+    },
+    {
+      "id": "tool:microsoft-identity-web",
+      "type": "tool",
+      "name": "Microsoft.Identity.Web",
+      "description": "Public SDK; version 2.10.0 added composite OBO with assertion and sub_assertion, naming PFT as the example.",
+      "url": "https://github.com/AzureAD/microsoft-identity-web"
+    },
+    {
+      "id": "product:entra-id",
+      "type": "product",
+      "name": "Microsoft Entra ID",
+      "description": "Issuer of PFTs and actor tokens and the exchange endpoint for PFT-to-OBO."
+    },
+    {
+      "id": "product:power-automate",
+      "type": "product",
+      "name": "Power Automate",
+      "description": "Actionable-message scenarios use token type AadPfatToken (PFT + POP)."
+    },
+    {
+      "id": "product:actionable-messages",
+      "type": "product",
+      "name": "Outlook Actionable Messages",
+      "description": "Provider portal maps AAD-PFAT to AadPfatToken and forces it for Power Automate registrations."
+    },
+    {
+      "id": "product:agent-365",
+      "type": "product",
+      "name": "Microsoft Agent 365",
+      "description": "Direct OpenTelemetry delegated routes accept Bearer and MSAuth1.0 PFAT."
+    },
+    {
+      "id": "product:exchange-online",
+      "type": "product",
+      "name": "Exchange Online",
+      "description": "Cross-cloud Availability Address Space uses PFT; Exchange Server SE enables app_asserted_user_msservice_v1 for first-party actors."
+    },
+    {
+      "id": "product:dataverse",
+      "type": "product",
+      "name": "Microsoft Dataverse",
+      "description": "Exposes internal PFT provider, transform and PFT-OBO contracts; live producer path not yet recovered."
+    },
+    {
+      "id": "product:microsoft-graph",
+      "type": "product",
+      "name": "Microsoft Graph",
+      "description": "Accepted a PFAT pair and a bearer-transported PFT in controlled tests."
+    },
+    {
+      "id": "concept:token-family-classification",
+      "type": "concept",
+      "name": "Classify tokens by scheme and header, not claims",
+      "description": "PFT classification is a header-and-transport property; payload claims cannot distinguish a bearer PFT from an ordinary bearer."
+    },
+    {
+      "id": "concept:layered-s2s-trust-model",
+      "type": "concept",
+      "name": "Five-layer S2S trust model",
+      "description": "Creation, actor binding, receiver policy, exchange, and route authorization are separate guards; a valid carrier is not a protected effect."
+    },
+    {
+      "id": "organization:microsoft",
+      "type": "organization",
+      "name": "Microsoft",
+      "description": "Vendor of the S2S token families described."
+    },
+    {
+      "id": "artifact:app-asserted-user-msservice-v1",
+      "type": "artifact",
+      "name": "app_asserted_user_msservice_v1",
+      "description": "Microsoft-internal member of the asserted-token family: a Microsoft backend asserts a user in a customer tenant to a relying party, with an isconsumer claim selecting business or consumer mode; not exchanged at the Entra token endpoint and carries no refresh token."
+    },
+    {
+      "id": "artifact:service-asserted-app-v1",
+      "type": "artifact",
+      "name": "service_asserted_app_v1",
+      "description": "Sibling of app_asserted_user_v1 that asserts an application rather than a user; advertised by Exchange Online challenges and named in SharePoint's 2025 Zero Day Quest rules."
+    }
+  ],
+  "relations": [
+    {
+      "from": "api:msauth1-pfat",
+      "rel": "requires",
+      "to": "artifact:protected-forwarded-token",
+      "evidence": "the access token must satisfy IsProtectedForwardableToken"
+    },
+    {
+      "from": "api:msauth1-pfat",
+      "rel": "requires",
+      "to": "artifact:actor-token",
+      "evidence": "actortoken= must validate as an app-only token"
+    },
+    {
+      "from": "api:msauth1-at-pop",
+      "rel": "requires",
+      "to": "artifact:protected-forwarded-token",
+      "evidence": "the popToken JWS carries the PFT as its payload token"
+    },
+    {
+      "from": "api:msauth1-at-pop",
+      "rel": "requires",
+      "to": "artifact:actor-token",
+      "evidence": "the actor token's cnf claim holds the PoP public key that verifies the wrapper"
+    },
+    {
+      "from": "api:pft-obo-exchange",
+      "rel": "requires",
+      "to": "artifact:protected-forwarded-token",
+      "evidence": "assertion=<pft>"
+    },
+    {
+      "from": "api:pft-obo-exchange",
+      "rel": "requires",
+      "to": "artifact:actor-token",
+      "evidence": "sub_assertion=<actor-token>"
+    },
+    {
+      "from": "api:pft-obo-exchange",
+      "rel": "part-of",
+      "to": "product:entra-id",
+      "evidence": "the exchange is a jwt-bearer on_behalf_of request to the Entra token endpoint"
+    },
+    {
+      "from": "artifact:protected-forwarded-token",
+      "rel": "uses",
+      "to": "feature:pft-nonce-transform",
+      "evidence": "the header you see on the wire is not the header that was signed"
+    },
+    {
+      "from": "artifact:protected-forwarded-token",
+      "rel": "stores",
+      "to": "artifact:xms-pftexp-claim",
+      "evidence": "optional payload claim xms_pftexp"
+    },
+    {
+      "from": "tool:microsoft-identitymodel-s2s",
+      "rel": "related-to",
+      "to": "api:msauth1-pfat",
+      "evidence": "implements PFAT parsing, validation and policy"
+    },
+    {
+      "from": "tool:microsoft-identitymodel-s2s",
+      "rel": "related-to",
+      "to": "artifact:app-asserted-user-v1",
+      "evidence": "current S2S code supports both families side by side; the PFAT handler rejects app-asserted tokens"
+    },
+    {
+      "from": "tool:microsoft-identity-web",
+      "rel": "related-to",
+      "to": "api:pft-obo-exchange",
+      "evidence": "2.10.0 added composite OBO tokens, naming PFT as the example"
+    },
+    {
+      "from": "product:power-automate",
+      "rel": "uses",
+      "to": "api:msauth1-at-pop",
+      "evidence": "AadPfatToken (PFT + POP) wording is strongly consistent with AT_POP; exact header unobserved"
+    },
+    {
+      "from": "product:actionable-messages",
+      "rel": "related-to",
+      "to": "product:power-automate",
+      "evidence": "portal forces Power Automate registrations onto AAD-PFAT"
+    },
+    {
+      "from": "product:agent-365",
+      "rel": "uses",
+      "to": "api:msauth1-pfat",
+      "evidence": "delegated OpenTelemetry route accepts MSAuth1.0 PFAT"
+    },
+    {
+      "from": "product:exchange-online",
+      "rel": "uses",
+      "to": "artifact:protected-forwarded-token",
+      "evidence": "Availability Address Space uses PFT"
+    },
+    {
+      "from": "product:exchange-online",
+      "rel": "uses",
+      "to": "artifact:app-asserted-user-v1",
+      "evidence": "Exchange Server SE OAuth configuration enables app_asserted_user_msservice_v1 for first-party actors"
+    },
+    {
+      "from": "product:dataverse",
+      "rel": "related-to",
+      "to": "artifact:protected-forwarded-token",
+      "evidence": "XRM contracts expose ICdsProtectedForwardedTokenProvider and TransformProtectedForwardedToken"
+    },
+    {
+      "from": "product:microsoft-graph",
+      "rel": "related-to",
+      "to": "api:msauth1-pfat",
+      "evidence": "Graph accepted a self-assembled PFAT pair for one owned application"
+    },
+    {
+      "from": "concept:token-family-classification",
+      "rel": "related-to",
+      "to": "feature:pft-nonce-transform",
+      "evidence": "the decisive nonce is in the wire JWT header"
+    },
+    {
+      "from": "concept:layered-s2s-trust-model",
+      "rel": "related-to",
+      "to": "api:msauth1-pfat",
+      "evidence": "creation, actor binding, receiver policy, exchange and authorization are separate guards"
+    },
+    {
+      "from": "organization:microsoft",
+      "rel": "related-to",
+      "to": "tool:microsoft-identitymodel-s2s",
+      "evidence": "Microsoft-proprietary token forwarding family implemented in Microsoft.IdentityModel.S2S"
+    },
+    {
+      "from": "artifact:app-asserted-user-msservice-v1",
+      "rel": "extends",
+      "to": "artifact:app-asserted-user-v1",
+      "evidence": "Microsoft.IdentityModel.S2S TokenVersions and S2SUtils asserted-mode switch"
+    },
+    {
+      "from": "artifact:service-asserted-app-v1",
+      "rel": "extends",
+      "to": "artifact:app-asserted-user-v1",
+      "evidence": "Same parser; Exchange Online token_types advertises both _v1 values"
+    },
+    {
+      "from": "product:exchange-online",
+      "rel": "uses",
+      "to": "artifact:app-asserted-user-msservice-v1",
+      "evidence": "Exchange Server SE OAuth configuration enables the msservice variant for three first-party actors"
+    }
+  ],
+  "attackPaths": [],
+  "detections": [],
+  "mitigations": [
+    "Receivers should validate actor tenant and actor application together, enforce non-empty actor allowlists, keep audience validation on, and make a separate route and object authorization decision after token validation."
+  ],
+  "status": [],
+  "resources": [
+    {
+      "name": "US11121873B2, protected forwarded access tokens with PoP key",
+      "url": "https://patents.google.com/patent/US11121873B2"
+    },
+    {
+      "name": "US11658983B2, PFT access protocols receiver policy",
+      "url": "https://patents.google.com/patent/US11658983B2"
+    },
+    {
+      "name": "Microsoft.Identity.Web",
+      "url": "https://github.com/AzureAD/microsoft-identity-web"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "cleanup_complete": true,
+  "items": [
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 719.55,
+        "headers": {
+          "Date": "Fri, 31 Jul 2026 21:12:13 GMT",
+          "client-request-id": "00000000-0000-0000-0000-0000000002a6",
+          "request-id": "00000000-0000-0000-0000-0000000002a6"
+        },
+        "label": "source_session_tap_cleanup_delete_tap",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002a7"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:12:14Z",
+      "kind": "graph-existing-user-one-time-tap",
+      "metadata": {
+        "one_time": true,
+        "user_id": "00000000-0000-0000-0000-000000000034"
+      },
+      "registered_at": "2026-07-31T21:09:45Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002a7",
+      "status": "verified",
+      "verification": {
+        "poll_attempts": 1,
+        "response": {
+          "body": {
+            "error": {
+              "code": "resourceNotFound",
+              "innerError": {
+                "client-request-id": "00000000-0000-0000-0000-0000000002a8",
+                "date": "2026-07-31T21:12:15",
+                "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002a7]",
+                "request-id": "00000000-0000-0000-0000-0000000002a8"
+              },
+              "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002a7]"
+            }
+          },
+          "classification": "not_found",
+          "elapsed_ms": 316.87,
+          "headers": {
+            "Content-Type": "application/json",
+            "Date": "Fri, 31 Jul 2026 21:12:14 GMT",
+            "client-request-id": "00000000-0000-0000-0000-0000000002a8",
+            "request-id": "00000000-0000-0000-0000-0000000002a8"
+          },
+          "label": "source_session_tap_cleanup_verify_tap_absent_1",
+          "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002a7]",
+          "method": "GET",
+          "status": 404,
+          "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002a7"
+        }
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:12:15Z"
+    },
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 657.22,
+        "headers": {
+          "Date": "Fri, 31 Jul 2026 21:08:31 GMT",
+          "client-request-id": "00000000-0000-0000-0000-0000000002a9",
+          "request-id": "00000000-0000-0000-0000-0000000002a9"
+        },
+        "label": "source_session_tap_cleanup_delete_tap",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002aa"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:08:31Z",
+      "kind": "graph-existing-user-one-time-tap",
+      "metadata": {
+        "one_time": true,
+        "user_id": "00000000-0000-0000-0000-000000000034"
+      },
+      "registered_at": "2026-07-31T21:07:23Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002aa",
+      "status": "verified",
+      "verification": {
+        "poll_attempts": 1,
+        "response": {
+          "body": {
+            "error": {
+              "code": "resourceNotFound",
+              "innerError": {
+                "client-request-id": "00000000-0000-0000-0000-0000000002ab",
+                "date": "2026-07-31T21:08:32",
+                "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002aa]",
+                "request-id": "00000000-0000-0000-0000-0000000002ab"
+              },
+              "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002aa]"
+            }
+          },
+          "classification": "not_found",
+          "elapsed_ms": 310.8,
+          "headers": {
+            "Content-Type": "application/json",
+            "Date": "Fri, 31 Jul 2026 21:08:31 GMT",
+            "client-request-id": "00000000-0000-0000-0000-0000000002ab",
+            "request-id": "00000000-0000-0000-0000-0000000002ab"
+          },
+          "label": "source_session_tap_cleanup_verify_tap_absent_1",
+          "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002aa]",
+          "method": "GET",
+          "status": 404,
+          "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002aa"
+        }
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:08:32Z"
+    },
+    {
+      "action_result": {
+        "classification": "accepted",
+        "elapsed_ms": 969.93,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Fri, 31 Jul 2026 21:08:30 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002ac"
+        },
+        "label": "cleanup_delete_pluginassemblies",
+        "method": "DELETE",
+        "status": 204,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/pluginassemblies(00000000-0000-0000-0000-0000000002ad)"
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-07-31T21:08:30Z",
+      "kind": "pluginassemblies",
+      "metadata": {},
+      "registered_at": "2026-07-31T21:08:24Z",
+      "resource_id": "00000000-0000-0000-0000-0000000002ad",
+      "status": "verified",
+      "verification": {
+        "classification": "not_found",
+        "elapsed_ms": 365.56,
+        "headers": {
+          "Content-Type": "application/json; odata.metadata=minimal",
+          "Date": "Fri, 31 Jul 2026 21:08:31 GMT",
+          "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002ae"
+        },
+        "label": "cleanup_verify_pluginassemblies",
+        "message": "Entity 'pluginassembly' With Id = 00000000-0000-0000-0000-0000000002ad Does Not Exist",
+        "method": "GET",
+        "status": 404,
+        "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/pluginassemblies(00000000-0000-0000-0000-0000000002ad)?%24select=createdon"
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-07-31T21:08:31Z"
+    }
+  ],
+  "not_required_reason": "",
+  "required": true,
+  "residual_state": [],
+  "schema_version": 1,
+  "updated_at": "2026-07-31T21:12:15Z",
+  "verified": true
+}

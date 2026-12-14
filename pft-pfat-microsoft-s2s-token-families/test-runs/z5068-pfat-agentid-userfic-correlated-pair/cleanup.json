@@ -1,0 +1,958 @@
+{
+  "cleanup_complete": true,
+  "items": [
+    {
+      "action_result": {
+        "complete": false,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 404
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:36:38Z",
+      "kind": "graph-application",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000015"
+      },
+      "registered_at": "2026-08-01T21:35:02Z",
+      "resource_id": "00000000-0000-0000-0000-000000000015",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:40:22Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:36:37Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000015"
+      },
+      "registered_at": "2026-08-01T21:35:10Z",
+      "resource_id": "00000000-0000-0000-0000-000000000016",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:40:22Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:36:37Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000017"
+      },
+      "registered_at": "2026-08-01T21:35:24Z",
+      "resource_id": "00000000-0000-0000-0000-000000000017",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:40:22Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:36:36Z",
+      "kind": "oauth2-permission-grant",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:35:25Z",
+      "resource_id": "GjoAahdDt0SrFFJ_xLgEE_FR6-f1fTdJlJw0Qfw417o",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:40:22Z"
+    },
+    {
+      "action_result": {
+        "complete": true,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 204
+          },
+          {
+            "phase": "hard-delete",
+            "status": 204
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:36:20Z",
+      "kind": "graph-application",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000018"
+      },
+      "registered_at": "2026-08-01T21:35:40Z",
+      "resource_id": "00000000-0000-0000-0000-000000000019",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-08-01T21:36:36Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:36:19Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000018"
+      },
+      "registered_at": "2026-08-01T21:35:40Z",
+      "resource_id": "00000000-0000-0000-0000-00000000001a",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:40:21Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:36:19Z",
+      "kind": "oauth2-permission-grant",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:35:45Z",
+      "resource_id": "GjoAahdDt0SrFFJ_xLgEE7uKUelRzaZGphnyJq6Ag44",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:40:21Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:36:18Z",
+      "kind": "oauth2-permission-grant",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:35:49Z",
+      "resource_id": "u4pR6VHNpkamGfImroCDjvFR6-f1fTdJlJw0Qfw417o",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:40:21Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:36:18Z",
+      "kind": "app-role-assignment",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:35:50Z",
+      "resource_id": "GjoAahdDt0SrFFJ_xLgEE50klZDY8G1NlufwsamVpvg",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:40:21Z"
+    },
+    {
+      "action_result": {
+        "complete": true,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 204
+          },
+          {
+            "phase": "hard-delete",
+            "status": 204
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:36:07Z",
+      "kind": "graph-user",
+      "metadata": {
+        "user_principal_name": "user@contoso.example"
+      },
+      "registered_at": "2026-08-01T21:35:50Z",
+      "resource_id": "00000000-0000-0000-0000-00000000001b",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-08-01T21:36:18Z"
+    },
+    {
+      "action_result": {
+        "complete": true,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 404
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 204
+          },
+          {
+            "phase": "hard-delete",
+            "status": 204
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 404
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:40:07Z",
+      "kind": "graph-application",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-00000000001c"
+      },
+      "registered_at": "2026-08-01T21:38:45Z",
+      "resource_id": "00000000-0000-0000-0000-00000000001c",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:41:52Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:40:07Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-00000000001c"
+      },
+      "registered_at": "2026-08-01T21:38:52Z",
+      "resource_id": "00000000-0000-0000-0000-00000000001d",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:41:51Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:40:06Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-00000000001e"
+      },
+      "registered_at": "2026-08-01T21:39:06Z",
+      "resource_id": "00000000-0000-0000-0000-00000000001e",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:41:51Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:40:06Z",
+      "kind": "oauth2-permission-grant",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:39:07Z",
+      "resource_id": "IFpP-UO0RUipOrVqPYStEvFR6-f1fTdJlJw0Qfw417o",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:41:51Z"
+    },
+    {
+      "action_result": {
+        "complete": false,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 404
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:39:48Z",
+      "kind": "graph-application",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-00000000001f"
+      },
+      "registered_at": "2026-08-01T21:39:19Z",
+      "resource_id": "00000000-0000-0000-0000-000000000020",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:41:51Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:39:47Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-00000000001f"
+      },
+      "registered_at": "2026-08-01T21:39:19Z",
+      "resource_id": "00000000-0000-0000-0000-000000000021",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:41:50Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:39:46Z",
+      "kind": "oauth2-permission-grant",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:39:27Z",
+      "resource_id": "IFpP-UO0RUipOrVqPYStEsUkQkwpHEFBmbIfA8agFp0",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:41:50Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:39:46Z",
+      "kind": "oauth2-permission-grant",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:39:30Z",
+      "resource_id": "xSRCTCkcQUGZsh8DxqAWnfFR6-f1fTdJlJw0Qfw417o",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:41:50Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:39:45Z",
+      "kind": "app-role-assignment",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:39:31Z",
+      "resource_id": "IFpP-UO0RUipOrVqPYStEoWu7QdNy-FFoxl793whHss",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:41:50Z"
+    },
+    {
+      "action_result": {
+        "complete": true,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 204
+          },
+          {
+            "phase": "hard-delete",
+            "status": 204
+          },
+          {
+            "phase": "hard-delete",
+            "status": 404
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:39:35Z",
+      "kind": "graph-user",
+      "metadata": {
+        "user_principal_name": "user@contoso.example"
+      },
+      "registered_at": "2026-08-01T21:39:31Z",
+      "resource_id": "00000000-0000-0000-0000-000000000022",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-08-01T21:39:45Z"
+    },
+    {
+      "action_result": {
+        "complete": true,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 404
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 404
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 204
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 404
+          },
+          {
+            "phase": "hard-delete",
+            "status": 204
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:46:13Z",
+      "kind": "graph-application",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000023"
+      },
+      "registered_at": "2026-08-01T21:45:10Z",
+      "resource_id": "00000000-0000-0000-0000-000000000023",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-08-01T21:46:27Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:46:13Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000023"
+      },
+      "registered_at": "2026-08-01T21:45:25Z",
+      "resource_id": "00000000-0000-0000-0000-000000000024",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:47:05Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:46:12Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000025"
+      },
+      "registered_at": "2026-08-01T21:45:43Z",
+      "resource_id": "00000000-0000-0000-0000-000000000025",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:47:05Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:46:12Z",
+      "kind": "oauth2-permission-grant",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:45:46Z",
+      "resource_id": "DS0JfS8loUOZAYqJ7e4wt_FR6-f1fTdJlJw0Qfw417o",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:47:05Z"
+    },
+    {
+      "action_result": {
+        "complete": false,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 404
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 400
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:45:53Z",
+      "kind": "graph-application",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000026"
+      },
+      "registered_at": "2026-08-01T21:45:52Z",
+      "resource_id": "00000000-0000-0000-0000-000000000027",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:47:05Z"
+    },
+    {
+      "action_result": {
+        "status": 404
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:45:53Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000026"
+      },
+      "registered_at": "2026-08-01T21:45:52Z",
+      "resource_id": "00000000-0000-0000-0000-000000000028",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-08-01T21:45:53Z"
+    },
+    {
+      "action_result": {
+        "complete": false,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 204
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 404
+          },
+          {
+            "phase": "typed-blueprint-delete",
+            "status": 404
+          },
+          {
+            "phase": "hard-delete",
+            "status": 404
+          },
+          {
+            "phase": "hard-delete",
+            "status": 204
+          },
+          {
+            "phase": "hard-delete",
+            "status": 404
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:48:30Z",
+      "kind": "graph-application",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000029"
+      },
+      "registered_at": "2026-08-01T21:47:15Z",
+      "resource_id": "00000000-0000-0000-0000-000000000029",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 1,
+      "verified": true,
+      "verified_at": "2026-08-01T21:48:48Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:48:29Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-000000000029"
+      },
+      "registered_at": "2026-08-01T21:47:23Z",
+      "resource_id": "00000000-0000-0000-0000-00000000002a",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:49:12Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:48:28Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-00000000002b"
+      },
+      "registered_at": "2026-08-01T21:47:30Z",
+      "resource_id": "00000000-0000-0000-0000-00000000002b",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:49:12Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:48:28Z",
+      "kind": "oauth2-permission-grant",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:47:41Z",
+      "resource_id": "l-y0JZj8h0aDo0ZsJFojOvFR6-f1fTdJlJw0Qfw417o",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:49:11Z"
+    },
+    {
+      "action_result": {
+        "complete": true,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 204
+          },
+          {
+            "phase": "hard-delete",
+            "status": 404
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:48:26Z",
+      "kind": "graph-application",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-00000000002c"
+      },
+      "registered_at": "2026-08-01T21:47:55Z",
+      "resource_id": "00000000-0000-0000-0000-00000000002d",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:49:11Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:48:26Z",
+      "kind": "graph-service-principal",
+      "metadata": {
+        "app_id": "00000000-0000-0000-0000-00000000002c"
+      },
+      "registered_at": "2026-08-01T21:47:55Z",
+      "resource_id": "00000000-0000-0000-0000-00000000002e",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:49:11Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:48:25Z",
+      "kind": "oauth2-permission-grant",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:48:06Z",
+      "resource_id": "l-y0JZj8h0aDo0ZsJFojOjtb8xO7yJBGsiUCzd7f_CI",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:49:11Z"
+    },
+    {
+      "action_result": {
+        "status": 204
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:48:24Z",
+      "kind": "oauth2-permission-grant",
+      "metadata": {},
+      "registered_at": "2026-08-01T21:48:07Z",
+      "resource_id": "O1vzE7vIkEayJQLN3t_8IvFR6-f1fTdJlJw0Qfw417o",
+      "status": "verified",
+      "verification": {
+        "status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:49:10Z"
+    },
+    {
+      "action_result": {
+        "complete": true,
+        "statuses": [
+          {
+            "phase": "soft-delete",
+            "status": 204
+          },
+          {
+            "phase": "hard-delete",
+            "status": 204
+          },
+          {
+            "phase": "hard-delete",
+            "status": 404
+          }
+        ]
+      },
+      "action_succeeded": true,
+      "attempt_count": 1,
+      "attempted": true,
+      "attempted_at": "2026-08-01T21:48:14Z",
+      "kind": "graph-user",
+      "metadata": {
+        "user_principal_name": "user@contoso.example"
+      },
+      "registered_at": "2026-08-01T21:48:07Z",
+      "resource_id": "00000000-0000-0000-0000-00000000002f",
+      "status": "verified",
+      "verification": {
+        "active_status": 404,
+        "deleted_status": 404
+      },
+      "verification_attempt_count": 2,
+      "verified": true,
+      "verified_at": "2026-08-01T21:49:10Z"
+    }
+  ],
+  "not_required_reason": "",
+  "required": true,
+  "residual_state": [],
+  "schema_version": 1,
+  "updated_at": "2026-08-01T21:52:05Z",
+  "verified": true
+}

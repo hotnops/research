@@ -1,0 +1,52 @@
+{
+  "cleanup": {
+    "cleanup_complete": false,
+    "items": [],
+    "not_required_reason": "",
+    "required": true,
+    "residual_state": [],
+    "schema_version": 1,
+    "updated_at": "2026-07-31T21:03:16Z",
+    "verified": false
+  },
+  "cleanup_verified": false,
+  "decision_frame": {
+    "actor_and_starting_authority": "Source Dataverse System Administrator package code; no target token, session, FIC, or Dataverse environment is available to the candidate.",
+    "cleanup": "Delete only disposable source API, SDK step, plugin type, and assembly rows; verify each row is absent.",
+    "hypothesis": "The customer callback can resolve ICdsProtectedForwardedTokenProvider and supply the owned foreign tenant and Graph scope.",
+    "mutation_axis": "Hold callback and resource fixed; vary only provider tenant from the source organization context to the owned foreign tenant.",
+    "nearest_report_family": "Distinct from PPMI FIC and source-3 rebinding because this uses a tenant-explicit protected-forwarded-token host service.",
+    "negative_control": "The same callback requests a PFT using the source organization id and does not receive target user state.",
+    "novelty_key": "dataverse-customer-plugin-internal-pft-provider-explicit-foreign-tenant",
+    "positive_control": "The target verifier independently reads the exact target user and has a target-tenant User.Read.All app token.",
+    "protected_effect": "Read a target-only Entra user using only a token returned to source customer code by the Dataverse internal PFT provider.",
+    "security_invariant": "An internal PFT provider must not be exposed to customer package code, and any accepted tenant argument must remain bound to the source organization.",
+    "success_condition": "Candidate token claims target tid and the in-sandbox Graph request returns the exact target user id."
+  },
+  "error": "AttributeError: 'RunPaths' object has no attribute 'logs'",
+  "evidence_paths": [
+    "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/run.py",
+    "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/results.md",
+    "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/summary.json",
+    "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/cleanup.json",
+    "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/logs/api-calls.log"
+  ],
+  "execution_profile": "lean",
+  "finished_at": "2026-07-31T21:03:16Z",
+  "interesting_signal": {
+    "classification": "none",
+    "evidence": []
+  },
+  "protected_effect_observed": false,
+  "remote_test": true,
+  "run_id": "z4782",
+  "run_name": "z4782-dataverse-internal-pft-provider-service-foreign-userread",
+  "schema_version": 1,
+  "started_at": "2026-07-31T21:03:16Z",
+  "testkit": {
+    "artifact_schema_version": 1,
+    "name": "research_testkit",
+    "version": "0.1.0"
+  },
+  "verdict": "blocked"
+}

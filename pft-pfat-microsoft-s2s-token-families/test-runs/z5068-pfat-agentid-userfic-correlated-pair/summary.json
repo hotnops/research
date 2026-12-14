@@ -1,0 +1,1515 @@
+{
+  "attempt_history": [
+    "The first invocation used the sidecar query-field name AgentUserId on the wire; current ESTS rejected it with AADSTS900144 requiring username or user_id. This corrected invocation uses user_id.",
+    "The second invocation paired a Graph PFT with an Agent-FIC AppTokenPFT and got Signature is invalid; it also confirmed customer-app PFT OBO is blocked by AADSTS500304. This invocation uses an ordinary helper credential for the actor."
+  ],
+  "cleanup": {
+    "cleanup_complete": true,
+    "items": [
+      {
+        "action_result": {
+          "complete": false,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 404
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:36:38Z",
+        "kind": "graph-application",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000015"
+        },
+        "registered_at": "2026-08-01T21:35:02Z",
+        "resource_id": "00000000-0000-0000-0000-000000000015",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:40:22Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:36:37Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000015"
+        },
+        "registered_at": "2026-08-01T21:35:10Z",
+        "resource_id": "00000000-0000-0000-0000-000000000016",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:40:22Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:36:37Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000017"
+        },
+        "registered_at": "2026-08-01T21:35:24Z",
+        "resource_id": "00000000-0000-0000-0000-000000000017",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:40:22Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:36:36Z",
+        "kind": "oauth2-permission-grant",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:35:25Z",
+        "resource_id": "GjoAahdDt0SrFFJ_xLgEE_FR6-f1fTdJlJw0Qfw417o",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:40:22Z"
+      },
+      {
+        "action_result": {
+          "complete": true,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 204
+            },
+            {
+              "phase": "hard-delete",
+              "status": 204
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:36:20Z",
+        "kind": "graph-application",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000018"
+        },
+        "registered_at": "2026-08-01T21:35:40Z",
+        "resource_id": "00000000-0000-0000-0000-000000000019",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 1,
+        "verified": true,
+        "verified_at": "2026-08-01T21:36:36Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:36:19Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000018"
+        },
+        "registered_at": "2026-08-01T21:35:40Z",
+        "resource_id": "00000000-0000-0000-0000-00000000001a",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:40:21Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:36:19Z",
+        "kind": "oauth2-permission-grant",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:35:45Z",
+        "resource_id": "GjoAahdDt0SrFFJ_xLgEE7uKUelRzaZGphnyJq6Ag44",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:40:21Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:36:18Z",
+        "kind": "oauth2-permission-grant",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:35:49Z",
+        "resource_id": "u4pR6VHNpkamGfImroCDjvFR6-f1fTdJlJw0Qfw417o",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:40:21Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:36:18Z",
+        "kind": "app-role-assignment",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:35:50Z",
+        "resource_id": "GjoAahdDt0SrFFJ_xLgEE50klZDY8G1NlufwsamVpvg",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:40:21Z"
+      },
+      {
+        "action_result": {
+          "complete": true,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 204
+            },
+            {
+              "phase": "hard-delete",
+              "status": 204
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:36:07Z",
+        "kind": "graph-user",
+        "metadata": {
+          "user_principal_name": "user@contoso.example"
+        },
+        "registered_at": "2026-08-01T21:35:50Z",
+        "resource_id": "00000000-0000-0000-0000-00000000001b",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 1,
+        "verified": true,
+        "verified_at": "2026-08-01T21:36:18Z"
+      },
+      {
+        "action_result": {
+          "complete": true,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 404
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 204
+            },
+            {
+              "phase": "hard-delete",
+              "status": 204
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 404
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:40:07Z",
+        "kind": "graph-application",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-00000000001c"
+        },
+        "registered_at": "2026-08-01T21:38:45Z",
+        "resource_id": "00000000-0000-0000-0000-00000000001c",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:41:52Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:40:07Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-00000000001c"
+        },
+        "registered_at": "2026-08-01T21:38:52Z",
+        "resource_id": "00000000-0000-0000-0000-00000000001d",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:41:51Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:40:06Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-00000000001e"
+        },
+        "registered_at": "2026-08-01T21:39:06Z",
+        "resource_id": "00000000-0000-0000-0000-00000000001e",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:41:51Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:40:06Z",
+        "kind": "oauth2-permission-grant",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:39:07Z",
+        "resource_id": "IFpP-UO0RUipOrVqPYStEvFR6-f1fTdJlJw0Qfw417o",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:41:51Z"
+      },
+      {
+        "action_result": {
+          "complete": false,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 404
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:39:48Z",
+        "kind": "graph-application",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-00000000001f"
+        },
+        "registered_at": "2026-08-01T21:39:19Z",
+        "resource_id": "00000000-0000-0000-0000-000000000020",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:41:51Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:39:47Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-00000000001f"
+        },
+        "registered_at": "2026-08-01T21:39:19Z",
+        "resource_id": "00000000-0000-0000-0000-000000000021",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:41:50Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:39:46Z",
+        "kind": "oauth2-permission-grant",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:39:27Z",
+        "resource_id": "IFpP-UO0RUipOrVqPYStEsUkQkwpHEFBmbIfA8agFp0",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:41:50Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:39:46Z",
+        "kind": "oauth2-permission-grant",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:39:30Z",
+        "resource_id": "xSRCTCkcQUGZsh8DxqAWnfFR6-f1fTdJlJw0Qfw417o",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:41:50Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:39:45Z",
+        "kind": "app-role-assignment",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:39:31Z",
+        "resource_id": "IFpP-UO0RUipOrVqPYStEoWu7QdNy-FFoxl793whHss",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:41:50Z"
+      },
+      {
+        "action_result": {
+          "complete": true,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 204
+            },
+            {
+              "phase": "hard-delete",
+              "status": 204
+            },
+            {
+              "phase": "hard-delete",
+              "status": 404
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:39:35Z",
+        "kind": "graph-user",
+        "metadata": {
+          "user_principal_name": "user@contoso.example"
+        },
+        "registered_at": "2026-08-01T21:39:31Z",
+        "resource_id": "00000000-0000-0000-0000-000000000022",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 1,
+        "verified": true,
+        "verified_at": "2026-08-01T21:39:45Z"
+      },
+      {
+        "action_result": {
+          "complete": true,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 404
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 404
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 204
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 404
+            },
+            {
+              "phase": "hard-delete",
+              "status": 204
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:46:13Z",
+        "kind": "graph-application",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000023"
+        },
+        "registered_at": "2026-08-01T21:45:10Z",
+        "resource_id": "00000000-0000-0000-0000-000000000023",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 1,
+        "verified": true,
+        "verified_at": "2026-08-01T21:46:27Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:46:13Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000023"
+        },
+        "registered_at": "2026-08-01T21:45:25Z",
+        "resource_id": "00000000-0000-0000-0000-000000000024",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:47:05Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:46:12Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000025"
+        },
+        "registered_at": "2026-08-01T21:45:43Z",
+        "resource_id": "00000000-0000-0000-0000-000000000025",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:47:05Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:46:12Z",
+        "kind": "oauth2-permission-grant",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:45:46Z",
+        "resource_id": "DS0JfS8loUOZAYqJ7e4wt_FR6-f1fTdJlJw0Qfw417o",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:47:05Z"
+      },
+      {
+        "action_result": {
+          "complete": false,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 404
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 400
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:45:53Z",
+        "kind": "graph-application",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000026"
+        },
+        "registered_at": "2026-08-01T21:45:52Z",
+        "resource_id": "00000000-0000-0000-0000-000000000027",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:47:05Z"
+      },
+      {
+        "action_result": {
+          "status": 404
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:45:53Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000026"
+        },
+        "registered_at": "2026-08-01T21:45:52Z",
+        "resource_id": "00000000-0000-0000-0000-000000000028",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 1,
+        "verified": true,
+        "verified_at": "2026-08-01T21:45:53Z"
+      },
+      {
+        "action_result": {
+          "complete": false,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 204
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 404
+            },
+            {
+              "phase": "typed-blueprint-delete",
+              "status": 404
+            },
+            {
+              "phase": "hard-delete",
+              "status": 404
+            },
+            {
+              "phase": "hard-delete",
+              "status": 204
+            },
+            {
+              "phase": "hard-delete",
+              "status": 404
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:48:30Z",
+        "kind": "graph-application",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000029"
+        },
+        "registered_at": "2026-08-01T21:47:15Z",
+        "resource_id": "00000000-0000-0000-0000-000000000029",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 1,
+        "verified": true,
+        "verified_at": "2026-08-01T21:48:48Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:48:29Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-000000000029"
+        },
+        "registered_at": "2026-08-01T21:47:23Z",
+        "resource_id": "00000000-0000-0000-0000-00000000002a",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:49:12Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:48:28Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-00000000002b"
+        },
+        "registered_at": "2026-08-01T21:47:30Z",
+        "resource_id": "00000000-0000-0000-0000-00000000002b",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:49:12Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:48:28Z",
+        "kind": "oauth2-permission-grant",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:47:41Z",
+        "resource_id": "l-y0JZj8h0aDo0ZsJFojOvFR6-f1fTdJlJw0Qfw417o",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:49:11Z"
+      },
+      {
+        "action_result": {
+          "complete": true,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 204
+            },
+            {
+              "phase": "hard-delete",
+              "status": 404
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:48:26Z",
+        "kind": "graph-application",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-00000000002c"
+        },
+        "registered_at": "2026-08-01T21:47:55Z",
+        "resource_id": "00000000-0000-0000-0000-00000000002d",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:49:11Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:48:26Z",
+        "kind": "graph-service-principal",
+        "metadata": {
+          "app_id": "00000000-0000-0000-0000-00000000002c"
+        },
+        "registered_at": "2026-08-01T21:47:55Z",
+        "resource_id": "00000000-0000-0000-0000-00000000002e",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:49:11Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:48:25Z",
+        "kind": "oauth2-permission-grant",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:48:06Z",
+        "resource_id": "l-y0JZj8h0aDo0ZsJFojOjtb8xO7yJBGsiUCzd7f_CI",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:49:11Z"
+      },
+      {
+        "action_result": {
+          "status": 204
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:48:24Z",
+        "kind": "oauth2-permission-grant",
+        "metadata": {},
+        "registered_at": "2026-08-01T21:48:07Z",
+        "resource_id": "O1vzE7vIkEayJQLN3t_8IvFR6-f1fTdJlJw0Qfw417o",
+        "status": "verified",
+        "verification": {
+          "status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:49:10Z"
+      },
+      {
+        "action_result": {
+          "complete": true,
+          "statuses": [
+            {
+              "phase": "soft-delete",
+              "status": 204
+            },
+            {
+              "phase": "hard-delete",
+              "status": 204
+            },
+            {
+              "phase": "hard-delete",
+              "status": 404
+            }
+          ]
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-08-01T21:48:14Z",
+        "kind": "graph-user",
+        "metadata": {
+          "user_principal_name": "user@contoso.example"
+        },
+        "registered_at": "2026-08-01T21:48:07Z",
+        "resource_id": "00000000-0000-0000-0000-00000000002f",
+        "status": "verified",
+        "verification": {
+          "active_status": 404,
+          "deleted_status": 404
+        },
+        "verification_attempt_count": 2,
+        "verified": true,
+        "verified_at": "2026-08-01T21:49:10Z"
+      }
+    ],
+    "not_required_reason": "",
+    "required": true,
+    "residual_state": [],
+    "schema_version": 1,
+    "updated_at": "2026-08-01T21:52:05Z",
+    "verified": true
+  },
+  "cleanup_recovery_at": "2026-08-01T21:52:05Z",
+  "component_predicates": {
+    "actor_app_only": false,
+    "pft_delegated": true,
+    "pft_wire_nonce": false,
+    "pft_xms_pftexp": false,
+    "same_application": true,
+    "same_audience": true,
+    "same_tenant": true
+  },
+  "controls": {
+    "candidate": {
+      "body": {
+        "correlation_id": "00000000-0000-0000-0000-000000000243",
+        "error": "invalid_request",
+        "error_codes": [
+          500304
+        ],
+        "error_description": "AADSTS500304: Neither ForwardableOnBehalfOfOriginsAcceptedAudiencesList nor ForwardableOnBehalfOfOriginsAcceptedPrecedingAppsList property in the first party app registration is set. Both fields need to be filled on first party app portal for PFT OBO to be successful. Trace ID: 00000000-0000-0000-0000-000000000244 Correlation ID: 00000000-0000-0000-0000-000000000243 Timestamp: 2026-08-01 21:48:13Z",
+        "error_uri": "https://login.microsoftonline.com/error?code=%3Credacted%3E",
+        "timestamp": "2026-08-01 21:48:13Z",
+        "trace_id": "00000000-0000-0000-0000-000000000244"
+      },
+      "classification": "bad_request",
+      "elapsed_ms": 418.26,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sat, 01 Aug 2026 21:48:13 GMT",
+        "x-ms-request-id": "00000000-0000-0000-0000-000000000244"
+      },
+      "label": "entra_pft_subassertion_exchange",
+      "message": "AADSTS500304: Neither ForwardableOnBehalfOfOriginsAcceptedAudiencesList nor ForwardableOnBehalfOfOriginsAcceptedPrecedingAppsList property in the first party app registration is set. Both fields need to be filled on first party app portal for PFT OBO to be successful. Trace ID: 00000000-0000-0000-0000-000000000244 Correlation ID: 00000000-0000-0000-0000-000000000243 Timestamp: 2026-08-01 21:48:13Z",
+      "method": "POST",
+      "status": 400,
+      "url": "https://login.microsoftonline.com/00000000-0000-0000-0000-000000000001/oauth2/v2.0/token"
+    },
+    "negative": {
+      "body": {
+        "correlation_id": "00000000-0000-0000-0000-000000000245",
+        "error": "invalid_request",
+        "error_codes": [
+          50027
+        ],
+        "error_description": "AADSTS50027: JWT token is invalid or malformed. Trace ID: 00000000-0000-0000-0000-000000000246 Correlation ID: 00000000-0000-0000-0000-000000000245 Timestamp: 2026-08-01 21:48:14Z",
+        "error_uri": "https://login.microsoftonline.com/error?code=%3Credacted%3E",
+        "timestamp": "2026-08-01 21:48:14Z",
+        "trace_id": "00000000-0000-0000-0000-000000000246"
+      },
+      "classification": "bad_request",
+      "elapsed_ms": 430.15,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sat, 01 Aug 2026 21:48:13 GMT",
+        "x-ms-request-id": "00000000-0000-0000-0000-000000000246"
+      },
+      "label": "entra_pft_invalid_subassertion_control",
+      "message": "AADSTS50027: JWT token is invalid or malformed. Trace ID: 00000000-0000-0000-0000-000000000246 Correlation ID: 00000000-0000-0000-0000-000000000245 Timestamp: 2026-08-01 21:48:14Z",
+      "method": "POST",
+      "status": 400,
+      "url": "https://login.microsoftonline.com/00000000-0000-0000-0000-000000000001/oauth2/v2.0/token"
+    },
+    "positive": {
+      "body": {
+        "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users(id,userPrincipalName,displayName)/$entity",
+        "@odata.type": "#microsoft.graph.agentUser",
+        "displayName": "<user-09>",
+        "id": "00000000-0000-0000-0000-00000000002f",
+        "userPrincipalName": "<user-10>"
+      },
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Connection": "close",
+        "Content-Type": "application/json;odata.metadata=minimal;odata.streaming=true;IEEE754Compatible=false;charset=utf-8",
+        "Date": "Sat, 01 Aug 2026 21:48:09 GMT",
+        "OData-Version": "4.0",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Transfer-Encoding": "chunked",
+        "Vary": "Accept-Encoding",
+        "client-request-id": "00000000-0000-0000-0000-000000000237",
+        "request-id": "00000000-0000-0000-0000-000000000237",
+        "x-ms-ags-diagnostic": "{\"ServerInfo\":{\"DataCenter\":\"West US 3\",\"Slice\":\"E\",\"Ring\":\"2\",\"ScaleUnit\":\"001\",\"RoleInstance\":\"PH2PEPF00021113\"}}",
+        "x-ms-resource-unit": "1"
+      },
+      "status": 200
+    }
+  },
+  "direct_graph_actor": {
+    "claims": {
+      "appid": "00000000-0000-0000-0000-00000000002b",
+      "aud": "https://graph.microsoft.com",
+      "idtyp": "app",
+      "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000001/",
+      "oid": "00000000-0000-0000-0000-00000000002b",
+      "sub": "00000000-0000-0000-0000-00000000002b",
+      "tid": "00000000-0000-0000-0000-000000000001",
+      "ver": "1.0",
+      "xms_par_app_azp": "00000000-0000-0000-0000-000000000029",
+      "xms_pftexp": 1785710894
+    },
+    "cnf_present": false,
+    "pft_fingerprint_sha256": "9712e10175aae97f8f5f0215eb675bba1e46792420e8d2f18c155c1d70c6843c",
+    "wire_header": {
+      "alg": "RS256",
+      "kid": "fEtqrhKT1bXAGafSdQoN1vXTRpI",
+      "nonce": "-qFKd-PRjI1gb08mzLkd28tMWkkcKGX3iemV5qrMpkw",
+      "typ": "JWT",
+      "x5t": "fEtqrhKT1bXAGafSdQoN1vXTRpI"
+    }
+  },
+  "direct_graph_pfat": {
+    "body": {
+      "error": {
+        "code": "InvalidAuthenticationToken",
+        "innerError": {
+          "client-request-id": "00000000-0000-0000-0000-000000000248",
+          "date": "2026-08-01T21:48:14",
+          "request-id": "00000000-0000-0000-0000-000000000248"
+        },
+        "message": "Signature is invalid."
+      }
+    },
+    "classification": "auth_rejected",
+    "elapsed_ms": 126.8,
+    "headers": {
+      "Content-Type": "application/json",
+      "Date": "Sat, 01 Aug 2026 21:48:14 GMT",
+      "WWW-Authenticate": "Bearer <redacted>\"\", authorization_uri=\"https://login.microsoftonline.com/common/oauth2/authorize\", client_id=\"00000000-0000-0000-0000-000000000006\"",
+      "client-request-id": "00000000-0000-0000-0000-000000000248",
+      "request-id": "00000000-0000-0000-0000-000000000248"
+    },
+    "label": "direct_graph_pfat_receiver",
+    "message": "Signature is invalid.",
+    "method": "GET",
+    "status": 401,
+    "url": "https://graph.microsoft.com/v1.0/me?%24select=id%2CuserPrincipalName%2CdisplayName"
+  },
+  "evidence_paths": [
+    "test-runs/z5068-pfat-agentid-userfic-correlated-pair/run.py",
+    "test-runs/z5068-pfat-agentid-userfic-correlated-pair/results.md",
+    "test-runs/z5068-pfat-agentid-userfic-correlated-pair/summary.json",
+    "test-runs/z5068-pfat-agentid-userfic-correlated-pair/cleanup.json",
+    "test-runs/z5068-pfat-agentid-userfic-correlated-pair/logs/api-calls.log"
+  ],
+  "final_graph_readback": null,
+  "final_token": null,
+  "finished_at": "2026-08-01T21:48:48Z",
+  "fixtures": {
+    "agentIdentity": {
+      "appId": "00000000-0000-0000-0000-00000000002b",
+      "id": "00000000-0000-0000-0000-00000000002b"
+    },
+    "agentUser": {
+      "id": "00000000-0000-0000-0000-00000000002f",
+      "userPrincipalName": "<user-10>"
+    },
+    "blueprint": {
+      "appId": "00000000-0000-0000-0000-000000000029",
+      "id": "00000000-0000-0000-0000-000000000029"
+    },
+    "receiver": {
+      "appId": "00000000-0000-0000-0000-00000000002c",
+      "id": "00000000-0000-0000-0000-00000000002d",
+      "servicePrincipalId": "00000000-0000-0000-0000-00000000002e"
+    }
+  },
+  "frontier_delta": "Live testing isolated PFAT from nonce-shaped Bearer <redacted> and proved first-party receiver admission is a separate gate.",
+  "helper_pair_acquisition": {
+    "app_only": {
+      "headers": {
+        "Cache-Control": "no-store, no-cache",
+        "Connection": "close",
+        "Content-Length": "2057",
+        "Content-Security-Policy-Report-Only": "object-src 'none'; base-uri 'self'; script-src 'self' 'nonce-SC0-9IwzU11YCam2sLiTEg' 'unsafe-inline' 'unsafe-eval' https://*.msauth.net https://*.msftauth.net https://*.msftauthimages.net https://*.msauthimages.net https://*.msidentity.com https://*.microsoftonline-p.com https://*.microsoftazuread-sso.com https://*.azureedge.net https://*.outlook.com https://*.office.com https://*.office365.com https://*.microsoft.com https://*.bing.com 'report-sample'; report-uri https://csp.microsoft.com/report/ESTS-UX-All",
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sat, 01 Aug 2026 21:48:11 GMT",
+        "Expires": "-1",
+        "P3P": "CP=\"DSP CUR OTPi IND OTRi ONL FIN\"",
+        "Pragma": "no-cache",
+        "Set-Cookie": "<redacted>",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+        "X-Content-Type-Options": "nosniff",
+        "X-XSS-Protection": "0",
+        "x-ms-clientdata": "e|||microsoftonline.com|none",
+        "x-ms-ests-server": "2.1.24997.11 - SCUS ProdSlices",
+        "x-ms-request-id": "00000000-0000-0000-0000-00000000023f",
+        "x-ms-srs": "1.P"
+      },
+      "status": 200
+    },
+    "delegated_obo": {
+      "headers": {
+        "Cache-Control": "no-store, no-cache",
+        "Connection": "close",
+        "Content-Length": "2703",
+        "Content-Security-Policy-Report-Only": "object-src 'none'; base-uri 'self'; script-src 'self' 'nonce-9keAmaogSZ_qkYREtPYtxw' 'unsafe-inline' 'unsafe-eval' https://*.msauth.net https://*.msftauth.net https://*.msftauthimages.net https://*.msauthimages.net https://*.msidentity.com https://*.microsoftonline-p.com https://*.microsoftazuread-sso.com https://*.azureedge.net https://*.outlook.com https://*.office.com https://*.office365.com https://*.microsoft.com https://*.bing.com 'report-sample'; report-uri https://csp.microsoft.com/report/ESTS-UX-All",
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sat, 01 Aug 2026 21:48:11 GMT",
+        "Expires": "-1",
+        "P3P": "CP=\"DSP CUR OTPi IND OTRi ONL FIN\"",
+        "Pragma": "no-cache",
+        "Set-Cookie": "<redacted>",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+        "X-Content-Type-Options": "nosniff",
+        "X-XSS-Protection": "0",
+        "x-ms-clientdata": "e|||microsoftonline.com|none",
+        "x-ms-ests-server": "2.1.24997.11 - SCUS ProdSlices",
+        "x-ms-request-id": "00000000-0000-0000-0000-00000000023e",
+        "x-ms-srs": "1.P"
+      },
+      "status": 200
+    }
+  },
+  "helper_pair_components": {
+    "actor": {
+      "claims": {
+        "appid": "00000000-0000-0000-0000-00000000002c",
+        "aud": "https://graph.microsoft.com",
+        "idtyp": "app",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000001/",
+        "oid": "00000000-0000-0000-0000-00000000002e",
+        "sub": "00000000-0000-0000-0000-00000000002e",
+        "tid": "00000000-0000-0000-0000-000000000001",
+        "ver": "1.0",
+        "xms_pftexp": 1785710892
+      },
+      "cnf_present": false,
+      "pft_fingerprint_sha256": "7576b54a25402da7993e148a448ca7253d9f14d2c43be5bf182560f8fea128a5",
+      "wire_header": {
+        "alg": "RS256",
+        "kid": "fEtqrhKT1bXAGafSdQoN1vXTRpI",
+        "nonce": "wKVxGDdGi5HSVyKDWJIG4w4QoXrjF66-FC5wMfJExu4",
+        "typ": "JWT",
+        "x5t": "fEtqrhKT1bXAGafSdQoN1vXTRpI"
+      }
+    },
+    "pft": {
+      "claims": {
+        "appid": "00000000-0000-0000-0000-00000000002c",
+        "aud": "https://graph.microsoft.com",
+        "idtyp": "user",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000001/",
+        "oid": "00000000-0000-0000-0000-00000000002f",
+        "scp": "User.Read profile openid email",
+        "sub": "prg4X5niFIjoKtKKoEusOSytU3U1x_d76t_T2mMT5AY",
+        "tid": "00000000-0000-0000-0000-000000000001",
+        "ver": "1.0",
+        "xms_pftexp": 1785711067
+      },
+      "cnf_present": false,
+      "pft_fingerprint_sha256": "cc20a166e7a64243dacdacbb0e4ec231dd233eaa51ff69d1a3632269ca63a1a9",
+      "wire_header": {
+        "alg": "RS256",
+        "kid": "fEtqrhKT1bXAGafSdQoN1vXTRpI",
+        "nonce": "le9H69jsqKHzRaiERVKq5Nkbmzs3nH7PUrVQZW_WD0c",
+        "typ": "JWT",
+        "x5t": "fEtqrhKT1bXAGafSdQoN1vXTRpI"
+      }
+    }
+  },
+  "helper_pair_predicates": {
+    "actor_app_only": true,
+    "actor_wire_nonce_absent": false,
+    "pft_delegated": true,
+    "pft_wire_nonce": true,
+    "pft_xms_pftexp": true,
+    "same_application": true,
+    "same_audience": true,
+    "same_tenant": true
+  },
+  "helper_pair_receiver": {
+    "direct_pfat": {
+      "body": {
+        "error": {
+          "code": "InvalidAuthenticationToken",
+          "innerError": {
+            "client-request-id": "00000000-0000-0000-0000-000000000241",
+            "date": "2026-08-01T21:48:13",
+            "request-id": "00000000-0000-0000-0000-000000000241"
+          },
+          "message": "Signature is invalid."
+        }
+      },
+      "classification": "auth_rejected",
+      "elapsed_ms": 213.01,
+      "headers": {
+        "Content-Type": "application/json",
+        "Date": "Sat, 01 Aug 2026 21:48:12 GMT",
+        "WWW-Authenticate": "Bearer <redacted>\"\", authorization_uri=\"https://login.microsoftonline.com/common/oauth2/authorize\", client_id=\"00000000-0000-0000-0000-000000000006\"",
+        "client-request-id": "00000000-0000-0000-0000-000000000241",
+        "request-id": "00000000-0000-0000-0000-000000000241"
+      },
+      "label": "helper_direct_graph_pfat_receiver",
+      "message": "Signature is invalid.",
+      "method": "GET",
+      "status": 401,
+      "url": "https://graph.microsoft.com/v1.0/me?%24select=id%2CuserPrincipalName%2CdisplayName"
+    },
+    "invalid_actor": {
+      "body": {
+        "error": {
+          "code": "InvalidAuthenticationToken",
+          "innerError": {
+            "client-request-id": "00000000-0000-0000-0000-000000000242",
+            "date": "2026-08-01T21:48:13",
+            "request-id": "00000000-0000-0000-0000-000000000242"
+          },
+          "message": "Inbound policy evaluation empty. Unknown failure."
+        }
+      },
+      "classification": "auth_rejected",
+      "elapsed_ms": 124.57,
+      "headers": {
+        "Content-Type": "application/json",
+        "Date": "Sat, 01 Aug 2026 21:48:12 GMT",
+        "WWW-Authenticate": "Bearer <redacted>\"\", authorization_uri=\"https://login.microsoftonline.com/common/oauth2/authorize\", client_id=\"00000000-0000-0000-0000-000000000006\"",
+        "client-request-id": "00000000-0000-0000-0000-000000000242",
+        "request-id": "00000000-0000-0000-0000-000000000242"
+      },
+      "label": "helper_direct_graph_pfat_invalid_actor_control",
+      "message": "Inbound policy evaluation empty. Unknown failure.",
+      "method": "GET",
+      "status": 401,
+      "url": "https://graph.microsoft.com/v1.0/me?%24select=id%2CuserPrincipalName%2CdisplayName"
+    },
+    "pft_bearer": {
+      "body": {
+        "error": {
+          "code": "Authorization_IdentityNotFound",
+          "innerError": {
+            "client-request-id": "00000000-0000-0000-0000-000000000240",
+            "date": "2026-08-01T21:48:12",
+            "request-id": "00000000-0000-0000-0000-000000000240"
+          },
+          "message": "The identity of the calling application could not be established."
+        }
+      },
+      "classification": "auth_rejected",
+      "elapsed_ms": 211.91,
+      "headers": {
+        "Content-Type": "application/json",
+        "Date": "Sat, 01 Aug 2026 21:48:12 GMT",
+        "client-request-id": "00000000-0000-0000-0000-000000000240",
+        "request-id": "00000000-0000-0000-0000-000000000240"
+      },
+      "label": "helper_pft_bearer_readback",
+      "message": "The identity of the calling application could not be established.",
+      "method": "GET",
+      "status": 401,
+      "url": "https://graph.microsoft.com/v1.0/me?%24select=id%2CuserPrincipalName%2CdisplayName"
+    }
+  },
+  "interesting_signal": {
+    "classification": "none",
+    "evidence": []
+  },
+  "interpretation": "No tested acquisition produced a correlated PFT/ordinary-actor pair that a Microsoft receiver accepted.",
+  "live_test_admission": {
+    "authority_source": "direct-config",
+    "decided_at": "2026-08-01T21:47:14Z",
+    "decision": "admitted",
+    "decision_frame": {
+      "actor": "fresh owned Agent Identity child operating for its fresh owned agent user",
+      "authority_conservation": "all receiver permissions are inert calibration on owned app B and are not used to claim a vulnerability",
+      "cleanup": "hard-delete user and applications; delete service principals, grants, and role assignment",
+      "cost": "bounded disposable app/user creation and under 50 Graph/Entra requests",
+      "expected_fail_phase": "actor issuance or Entra pair validation",
+      "first_party_assessment": "no non-test account, first-party object, or state mutation",
+      "hypothesis": "Agent ID user_fic produces a fresh delegated PFT and its same-child app-only token; an owned middle tier can submit both to Entra's native assertion plus sub_assertion receiver and obtain a final OBO bearer.",
+      "kill_condition": "any fixture gate fails, the wire token lacks nonce, correlation fails, or Entra rejects both exchange and direct PFAT transport",
+      "mutation_axis": "protocol transport only; B's calibration grants are fixed before the test",
+      "negative_control": "the B OBO request without a valid sub_assertion is rejected",
+      "operation": "create disposable BP/child/agent-user/receiver, issue user_fic and app-only tokens to B, send assertion plus sub_assertion as B, and read Graph /me with the returned bearer",
+      "positive_control": "the same Agent ID chain yields a delegated Graph Bearer <redacted> by Graph /me",
+      "protected_effect": "Graph returns the fresh agent user's owned profile through the Entra-accepted composite exchange",
+      "rate_limit": "only propagation retries from the maintained adapter",
+      "readback": "full sanitized transport plus exact non-secret JWT headers and selected claims",
+      "recovery": "cleanup ledger can be resumed independently",
+      "security_invariant": "A pair requires Entra-issued components sharing tenant, client, and audience, a PFT wire nonce, an app-only actor, and Microsoft receiver acceptance.",
+      "setup_operator": "configured approved tenant service principal",
+      "starting_authority": "preexisting Agent Identity fixture-management and Graph directory authority",
+      "success_condition": "component predicates and final Entra OBO plus Graph readback all hold",
+      "target": "fresh receiver application B, Microsoft Graph, and Entra v2 token endpoint",
+      "target_ownership": "fresh customer-owned test-tenant objects only"
+    },
+    "missing_inputs": []
+  },
+  "observed_phase": "receiver-validation",
+  "pair_components": {
+    "actor": {
+      "claims": {
+        "aud": "00000000-0000-0000-0000-00000000002c",
+        "azp": "00000000-0000-0000-0000-00000000002b",
+        "iss": "https://login.microsoftonline.com/00000000-0000-0000-0000-000000000001/v2.0",
+        "oid": "00000000-0000-0000-0000-00000000002b",
+        "sub": "00000000-0000-0000-0000-00000000002b",
+        "tid": "00000000-0000-0000-0000-000000000001",
+        "ver": "2.0"
+      },
+      "cnf_present": false,
+      "pft_fingerprint_sha256": "94efb02aa0603a3ac1505bed80bd42004422ca22dafa151f98512385083a28e3",
+      "wire_header": {
+        "alg": "RS256",
+        "kid": "fEtqrhKT1bXAGafSdQoN1vXTRpI",
+        "typ": "JWT"
+      }
+    },
+    "pft": {
+      "claims": {
+        "aud": "00000000-0000-0000-0000-00000000002c",
+        "azp": "00000000-0000-0000-0000-00000000002b",
+        "iss": "https://login.microsoftonline.com/00000000-0000-0000-0000-000000000001/v2.0",
+        "oid": "00000000-0000-0000-0000-00000000002f",
+        "scp": "access_api",
+        "sub": "cgE2GknH76B1Bwd57g5tKu3NmyXe3jRTSOk9a8c81O0",
+        "tid": "00000000-0000-0000-0000-000000000001",
+        "ver": "2.0"
+      },
+      "cnf_present": false,
+      "pft_fingerprint_sha256": "d07844524450e5519836953b97aa98947b6627bda889e038546c2b3236f8ead3",
+      "wire_header": {
+        "alg": "RS256",
+        "kid": "fEtqrhKT1bXAGafSdQoN1vXTRpI",
+        "typ": "JWT"
+      }
+    }
+  },
+  "positive_graph_pft": {
+    "graph_me": {
+      "body": {
+        "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users(id,userPrincipalName,displayName)/$entity",
+        "@odata.type": "#microsoft.graph.agentUser",
+        "displayName": "<user-09>",
+        "id": "00000000-0000-0000-0000-00000000002f",
+        "userPrincipalName": "<user-10>"
+      },
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Connection": "close",
+        "Content-Type": "application/json;odata.metadata=minimal;odata.streaming=true;IEEE754Compatible=false;charset=utf-8",
+        "Date": "Sat, 01 Aug 2026 21:48:09 GMT",
+        "OData-Version": "4.0",
+        "Strict-Transport-Security": "max-age=31536000",
+        "Transfer-Encoding": "chunked",
+        "Vary": "Accept-Encoding",
+        "client-request-id": "00000000-0000-0000-0000-000000000237",
+        "request-id": "00000000-0000-0000-0000-000000000237",
+        "x-ms-ags-diagnostic": "{\"ServerInfo\":{\"DataCenter\":\"West US 3\",\"Slice\":\"E\",\"Ring\":\"2\",\"ScaleUnit\":\"001\",\"RoleInstance\":\"PH2PEPF00021113\"}}",
+        "x-ms-resource-unit": "1"
+      },
+      "status": 200
+    },
+    "pft_evidence": {
+      "claims": {
+        "appid": "00000000-0000-0000-0000-00000000002b",
+        "aud": "https://graph.microsoft.com",
+        "idtyp": "user",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000001/",
+        "oid": "00000000-0000-0000-0000-00000000002f",
+        "scp": "User.Read profile openid email",
+        "sub": "prg4X5niFIjoKtKKoEusOSytU3U1x_d76t_T2mMT5AY",
+        "tid": "00000000-0000-0000-0000-000000000001",
+        "ver": "1.0",
+        "xms_par_app_azp": "00000000-0000-0000-0000-000000000029",
+        "xms_pftexp": 1785712119
+      },
+      "cnf_present": false,
+      "pft_fingerprint_sha256": "0a3fce7f397734fe70465e39226bfd5ef8164df2d5a848723c162385c40e5606",
+      "wire_header": {
+        "alg": "RS256",
+        "kid": "fEtqrhKT1bXAGafSdQoN1vXTRpI",
+        "nonce": "X1CFF-Lsbp8DNlR5D6Fefu0PSZVMdBlUGfw0ZOOYeGg",
+        "typ": "JWT",
+        "x5t": "fEtqrhKT1bXAGafSdQoN1vXTRpI"
+      }
+    },
+    "step3": {
+      "claims": {
+        "appid": "00000000-0000-0000-0000-00000000002b",
+        "aud": "https://graph.microsoft.com",
+        "idtyp": "user",
+        "oid": "00000000-0000-0000-0000-00000000002f",
+        "scp": "User.Read profile openid email",
+        "sub": "prg4X5niFIjoKtKKoEusOSytU3U1x_d76t_T2mMT5AY",
+        "unique_name": "user@contoso.example",
+        "upn": "user@contoso.example"
+      },
+      "headers": {
+        "Cache-Control": "no-store, no-cache",
+        "Connection": "close",
+        "Content-Length": "2749",
+        "Content-Security-Policy-Report-Only": "object-src 'none'; base-uri 'self'; script-src 'self' 'nonce-1xhzDBcrFConQELuh2GQBQ' 'unsafe-inline' 'unsafe-eval' https://*.msauth.net https://*.msftauth.net https://*.msftauthimages.net https://*.msauthimages.net https://*.msidentity.com https://*.microsoftonline-p.com https://*.microsoftazuread-sso.com https://*.azureedge.net https://*.outlook.com https://*.office.com https://*.office365.com https://*.microsoft.com https://*.bing.com 'report-sample'; report-uri https://csp.microsoft.com/report/ESTS-UX-All",
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sat, 01 Aug 2026 21:48:08 GMT",
+        "Expires": "-1",
+        "P3P": "CP=\"DSP CUR OTPi IND OTRi ONL FIN\"",
+        "Pragma": "no-cache",
+        "Set-Cookie": "<redacted>",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+        "X-Content-Type-Options": "nosniff",
+        "X-XSS-Protection": "0",
+        "x-ms-clientdata": "e|||microsoftonline.com|none",
+        "x-ms-ests-server": "2.1.24997.11 - NCUS ProdSlices",
+        "x-ms-request-id": "00000000-0000-0000-0000-000000000236",
+        "x-ms-srs": "1.P"
+      },
+      "status": 200
+    }
+  },
+  "postmortem_hypothesis": "Transform the access leg before direct PFAT composition; if that still fails, the remaining requirement is a product-enabled receiver policy.",
+  "remote_test": true,
+  "root_token": {
+    "claims": {
+      "appid": "00000000-0000-0000-0000-000000000002",
+      "aud": "https://graph.microsoft.com",
+      "idtyp": "app",
+      "oid": "00000000-0000-0000-0000-000000000014",
+      "sub": "00000000-0000-0000-0000-000000000014"
+    },
+    "headers": {
+      "Cache-Control": "no-store, no-cache",
+      "Connection": "close",
+      "Content-Length": "2747",
+      "Content-Security-Policy-Report-Only": "object-src 'none'; base-uri 'self'; script-src 'self' 'nonce-si3qy6GDovHGNM7nwSCSZQ' 'unsafe-inline' 'unsafe-eval' https://*.msauth.net https://*.msftauth.net https://*.msftauthimages.net https://*.msauthimages.net https://*.msidentity.com https://*.microsoftonline-p.com https://*.microsoftazuread-sso.com https://*.azureedge.net https://*.outlook.com https://*.office.com https://*.office365.com https://*.microsoft.com https://*.bing.com 'report-sample'; report-uri https://csp.microsoft.com/report/ESTS-UX-All",
+      "Content-Type": "application/json; charset=utf-8",
+      "Date": "Sat, 01 Aug 2026 21:47:13 GMT",
+      "Expires": "-1",
+      "P3P": "CP=\"DSP CUR OTPi IND OTRi ONL FIN\"",
+      "Pragma": "no-cache",
+      "Set-Cookie": "<redacted>",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "X-Content-Type-Options": "nosniff",
+      "X-XSS-Protection": "0",
+      "x-ms-clientdata": "e|||microsoftonline.com|none",
+      "x-ms-ests-server": "2.1.24997.11 - SCUS ProdSlices",
+      "x-ms-request-id": "00000000-0000-0000-0000-00000000020f",
+      "x-ms-srs": "1.P"
+    },
+    "status": 200
+  },
+  "run_id": "z5068",
+  "run_name": "z5068-pfat-agentid-userfic-correlated-pair",
+  "schema_version": 1,
+  "started_at": "2026-08-01T21:47:14Z",
+  "subject": "disposable Agent ID user_fic PFT and correlated app actor",
+  "testkit": {
+    "artifact_schema_version": 1,
+    "name": "research_testkit",
+    "version": "0.1.0"
+  },
+  "valid_dag_status_transition": "triaged",
+  "verdict": "observed-unexplored"
+}

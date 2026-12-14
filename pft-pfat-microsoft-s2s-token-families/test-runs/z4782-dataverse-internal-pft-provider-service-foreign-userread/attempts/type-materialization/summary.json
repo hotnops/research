@@ -1,0 +1,235 @@
+{
+  "cleanup": {
+    "cleanup_complete": true,
+    "items": [
+      {
+        "action_result": {
+          "classification": "accepted",
+          "elapsed_ms": 699.28,
+          "headers": {
+            "Date": "Fri, 31 Jul 2026 21:14:26 GMT",
+            "client-request-id": "00000000-0000-0000-0000-0000000002af",
+            "request-id": "00000000-0000-0000-0000-0000000002af"
+          },
+          "label": "source_session_tap_1_cleanup_delete_tap",
+          "method": "DELETE",
+          "status": 204,
+          "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002b0"
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-07-31T21:14:26Z",
+        "kind": "graph-existing-user-one-time-tap",
+        "metadata": {
+          "one_time": true,
+          "user_id": "00000000-0000-0000-0000-000000000034"
+        },
+        "registered_at": "2026-07-31T21:14:07Z",
+        "resource_id": "00000000-0000-0000-0000-0000000002b0",
+        "status": "verified",
+        "verification": {
+          "poll_attempts": 1,
+          "response": {
+            "body": {
+              "error": {
+                "code": "resourceNotFound",
+                "innerError": {
+                  "client-request-id": "00000000-0000-0000-0000-0000000002b1",
+                  "date": "2026-07-31T21:14:27",
+                  "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002b0]",
+                  "request-id": "00000000-0000-0000-0000-0000000002b1"
+                },
+                "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002b0]"
+              }
+            },
+            "classification": "not_found",
+            "elapsed_ms": 252.98,
+            "headers": {
+              "Content-Type": "application/json",
+              "Date": "Fri, 31 Jul 2026 21:14:27 GMT",
+              "client-request-id": "00000000-0000-0000-0000-0000000002b1",
+              "request-id": "00000000-0000-0000-0000-0000000002b1"
+            },
+            "label": "source_session_tap_1_cleanup_verify_tap_absent_1",
+            "message": "No matching authentication method found for the provided id value [00000000-0000-0000-0000-0000000002b0]",
+            "method": "GET",
+            "status": 404,
+            "url": "https://graph.microsoft.com/v1.0/users/00000000-0000-0000-0000-000000000034/authentication/temporaryAccessPassMethods/00000000-0000-0000-0000-0000000002b0"
+          }
+        },
+        "verification_attempt_count": 1,
+        "verified": true,
+        "verified_at": "2026-07-31T21:14:27Z"
+      },
+      {
+        "action_result": {
+          "classification": "accepted",
+          "elapsed_ms": 1123.54,
+          "headers": {
+            "Content-Type": "text/html; charset=utf-8",
+            "Date": "Fri, 31 Jul 2026 21:14:37 GMT",
+            "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002b2"
+          },
+          "label": "cleanup_delete_pluginassemblies",
+          "method": "DELETE",
+          "status": 204,
+          "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/pluginassemblies(00000000-0000-0000-0000-0000000002b3)"
+        },
+        "action_succeeded": true,
+        "attempt_count": 1,
+        "attempted": true,
+        "attempted_at": "2026-07-31T21:14:36Z",
+        "kind": "pluginassemblies",
+        "metadata": {},
+        "registered_at": "2026-07-31T21:14:30Z",
+        "resource_id": "00000000-0000-0000-0000-0000000002b3",
+        "status": "verified",
+        "verification": {
+          "classification": "not_found",
+          "elapsed_ms": 442.32,
+          "headers": {
+            "Content-Type": "application/json; odata.metadata=minimal",
+            "Date": "Fri, 31 Jul 2026 21:14:37 GMT",
+            "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002b4"
+          },
+          "label": "cleanup_verify_pluginassemblies",
+          "message": "Entity 'pluginassembly' With Id = 00000000-0000-0000-0000-0000000002b3 Does Not Exist",
+          "method": "GET",
+          "status": 404,
+          "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/pluginassemblies(00000000-0000-0000-0000-0000000002b3)?%24select=createdon"
+        },
+        "verification_attempt_count": 1,
+        "verified": true,
+        "verified_at": "2026-07-31T21:14:37Z"
+      }
+    ],
+    "not_required_reason": "",
+    "required": true,
+    "residual_state": [],
+    "schema_version": 1,
+    "updated_at": "2026-07-31T21:14:37Z",
+    "verified": true
+  },
+  "cleanup_verified": true,
+  "controls": {
+    "source_app_claims": {
+      "appid": "00000000-0000-0000-0000-000000000002",
+      "aud": "https://graph.microsoft.com",
+      "idtyp": "app",
+      "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000001/",
+      "oid": "00000000-0000-0000-0000-000000000014",
+      "roles": [
+        "Policy.Read.ConditionalAccess",
+        "Policy.ReadWrite.ConditionalAccess",
+        "AgentIdentityBlueprint.ReadWrite.All",
+        "UserAuthenticationMethod.ReadWrite.All",
+        "AgentIdentityBlueprint.Create",
+        "AgentIdentityBlueprint.UpdateAuthProperties.All",
+        "AgentIdentityBlueprint.AddRemoveCreds.All",
+        "AgentIdentityBlueprint.DeleteRestore.All",
+        "AgentIdentityBlueprint.UpdateBranding.All",
+        "AgentIdUser.ReadWrite.All",
+        "AgentIdentityBlueprint.Read.All",
+        "AuditLog.Read.All",
+        "Policy.Read.All",
+        "Application.Read.All"
+      ],
+      "sub": "00000000-0000-0000-0000-000000000014",
+      "tid": "00000000-0000-0000-0000-000000000001",
+      "ver": "1.0"
+    },
+    "source_claims": {
+      "appid": "00000000-0000-0000-0000-0000000002b5",
+      "aud": "https://orgexample.crm.dynamics.com",
+      "idtyp": "user",
+      "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000001/",
+      "oid": "00000000-0000-0000-0000-000000000034",
+      "scp": "user_impersonation",
+      "sub": "OLLzVVmAi2pTIgLDQoYj5xP9iSFGw9KRlWIIReveWfk",
+      "tid": "00000000-0000-0000-0000-000000000001",
+      "ver": "1.0"
+    },
+    "source_credential": "source-tenant-local-dataverse-first-party-certificate",
+    "source_session_tap": {
+      "device_code": "<redacted>",
+      "used": true
+    },
+    "source_whoami": {
+      "body": {
+        "@odata.context": "https://orgexample.crm.dynamics.com/api/data/v9.2/$metadata#Microsoft.Dynamics.CRM.WhoAmIResponse",
+        "BusinessUnitId": "00000000-0000-0000-0000-0000000002b6",
+        "OrganizationId": "00000000-0000-0000-0000-0000000002b7",
+        "UserId": "00000000-0000-0000-0000-0000000002b8"
+      },
+      "classification": "accepted",
+      "elapsed_ms": 345.4,
+      "headers": {
+        "Content-Type": "application/json; odata.metadata=minimal",
+        "Date": "Fri, 31 Jul 2026 21:14:27 GMT",
+        "x-ms-service-request-id": "00000000-0000-0000-0000-0000000002b9"
+      },
+      "label": "source_whoami",
+      "method": "GET",
+      "status": 200,
+      "url": "https://orgexample.crm.dynamics.com/api/data/v9.2/WhoAmI"
+    },
+    "target_claims": {
+      "appid": "00000000-0000-0000-0000-0000000002ba",
+      "aud": "https://graph.microsoft.com",
+      "idtyp": "app",
+      "iss": "https://sts.windows.net/00000000-0000-0000-0000-0000000002bb/",
+      "oid": "00000000-0000-0000-0000-0000000002bc",
+      "roles": [
+        "Mail.ReadWrite",
+        "User.Read.All"
+      ],
+      "sub": "00000000-0000-0000-0000-0000000002bc",
+      "tid": "00000000-0000-0000-0000-0000000002bb",
+      "ver": "1.0"
+    },
+    "target_user": {
+      "id_matched": true,
+      "status": 200
+    }
+  },
+  "decision_frame": {
+    "actor_and_starting_authority": "Source Dataverse System Administrator package code; no target token, session, FIC, or Dataverse environment is available to the candidate.",
+    "cleanup": "Delete only disposable source API, SDK step, plugin type, and assembly rows; verify each row is absent.",
+    "hypothesis": "The customer callback can resolve ICdsProtectedForwardedTokenProvider and supply the owned foreign tenant and Graph scope.",
+    "mutation_axis": "Hold callback and resource fixed; vary only provider tenant from the source organization context to the owned foreign tenant.",
+    "nearest_report_family": "Distinct from PPMI FIC and source-3 rebinding because this uses a tenant-explicit protected-forwarded-token host service.",
+    "negative_control": "The same callback requests a PFT using the source organization id and does not receive target user state.",
+    "novelty_key": "dataverse-customer-plugin-internal-pft-provider-explicit-foreign-tenant",
+    "positive_control": "The target verifier independently reads the exact target user and has a target-tenant User.Read.All app token.",
+    "protected_effect": "Read a target-only Entra user using only a token returned to source customer code by the Dataverse internal PFT provider.",
+    "security_invariant": "An internal PFT provider must not be exposed to customer package code, and any accepted tenant argument must remain bound to the source organization.",
+    "success_condition": "Candidate token claims target tid and the in-sandbox Graph request returns the exact target user id."
+  },
+  "error": "RuntimeError: probe type did not materialize",
+  "evidence_paths": [
+    "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/run.py",
+    "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/results.md",
+    "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/summary.json",
+    "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/cleanup.json",
+    "test-runs/z4782-dataverse-internal-pft-provider-service-foreign-userread/logs/api-calls.log"
+  ],
+  "execution_profile": "lean",
+  "finished_at": "2026-07-31T21:14:37Z",
+  "interesting_signal": {
+    "classification": "none",
+    "evidence": []
+  },
+  "protected_effect_observed": false,
+  "remote_test": true,
+  "run_id": "z4782",
+  "run_name": "z4782-dataverse-internal-pft-provider-service-foreign-userread",
+  "schema_version": 1,
+  "started_at": "2026-07-31T21:14:04Z",
+  "testkit": {
+    "artifact_schema_version": 1,
+    "name": "research_testkit",
+    "version": "0.1.0"
+  },
+  "verdict": "blocked"
+}

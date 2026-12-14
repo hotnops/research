@@ -1,0 +1,10 @@
+{
+  "cleanup_complete": true,
+  "items": [],
+  "not_required_reason": "read-only fresh token acquisition and receiver checks",
+  "required": false,
+  "residual_state": [],
+  "schema_version": 1,
+  "updated_at": "2026-08-01T21:51:09Z",
+  "verified": true
+}

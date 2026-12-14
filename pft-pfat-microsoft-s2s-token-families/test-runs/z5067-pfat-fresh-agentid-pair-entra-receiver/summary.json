@@ -1,0 +1,269 @@
+{
+  "cleanup": {
+    "cleanup_complete": true,
+    "items": [],
+    "not_required_reason": "read-only fresh token acquisition and receiver checks",
+    "required": false,
+    "residual_state": [],
+    "schema_version": 1,
+    "updated_at": "2026-08-01T21:51:09Z",
+    "verified": true
+  },
+  "component_predicates": {
+    "actor_app_only": true,
+    "distinct_issue": true,
+    "pft_app_leg": true,
+    "pft_wire_nonce": true,
+    "pft_xms_pftexp": true,
+    "same_application": true,
+    "same_audience": true,
+    "same_tenant": true
+  },
+  "components": {
+    "actor": {
+      "claims": {
+        "appid": "00000000-0000-0000-0000-000000000002",
+        "aud": "https://graph.microsoft.com",
+        "idtyp": "app",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000001/",
+        "oid": "00000000-0000-0000-0000-000000000014",
+        "roles": [
+          "Policy.Read.ConditionalAccess",
+          "Policy.ReadWrite.ConditionalAccess",
+          "AgentIdentityBlueprint.ReadWrite.All",
+          "UserAuthenticationMethod.ReadWrite.All",
+          "AgentIdentityBlueprint.Create",
+          "AgentIdentityBlueprint.UpdateAuthProperties.All",
+          "AgentIdentityBlueprint.AddRemoveCreds.All",
+          "AgentIdentityBlueprint.DeleteRestore.All",
+          "AgentIdentityBlueprint.UpdateBranding.All",
+          "AgentIdUser.ReadWrite.All",
+          "AgentIdentityBlueprint.Read.All",
+          "AuditLog.Read.All",
+          "Policy.Read.All",
+          "Application.Read.All"
+        ],
+        "sub": "00000000-0000-0000-0000-000000000014",
+        "tid": "00000000-0000-0000-0000-000000000001",
+        "ver": "1.0",
+        "xms_pftexp": 1785711069
+      },
+      "cnf_present": false,
+      "pft_fingerprint_sha256": "6da39aeddf4c0db36310f3a7a325f32cfefcc7457138dccb9f24e88f42cec129",
+      "wire_header": {
+        "alg": "RS256",
+        "kid": "fEtqrhKT1bXAGafSdQoN1vXTRpI",
+        "nonce": "hfZidYGyqShq1tvq37CeuRD3JXpnpSGQYW9VDiR_UM8",
+        "typ": "JWT",
+        "x5t": "fEtqrhKT1bXAGafSdQoN1vXTRpI"
+      }
+    },
+    "pft_before_forwarding": {
+      "claims": {
+        "appid": "00000000-0000-0000-0000-000000000002",
+        "aud": "https://graph.microsoft.com",
+        "idtyp": "app",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000001/",
+        "oid": "00000000-0000-0000-0000-000000000014",
+        "roles": [
+          "Policy.Read.ConditionalAccess",
+          "Policy.ReadWrite.ConditionalAccess",
+          "AgentIdentityBlueprint.ReadWrite.All",
+          "UserAuthenticationMethod.ReadWrite.All",
+          "AgentIdentityBlueprint.Create",
+          "AgentIdentityBlueprint.UpdateAuthProperties.All",
+          "AgentIdentityBlueprint.AddRemoveCreds.All",
+          "AgentIdentityBlueprint.DeleteRestore.All",
+          "AgentIdentityBlueprint.UpdateBranding.All",
+          "AgentIdUser.ReadWrite.All",
+          "AgentIdentityBlueprint.Read.All",
+          "AuditLog.Read.All",
+          "Policy.Read.All",
+          "Application.Read.All"
+        ],
+        "sub": "00000000-0000-0000-0000-000000000014",
+        "tid": "00000000-0000-0000-0000-000000000001",
+        "ver": "1.0",
+        "xms_pftexp": 1785711069
+      },
+      "cnf_present": false,
+      "pft_fingerprint_sha256": "72acb5abfd812f05cee2d3722756161aa863c809bea20ea1600a57f682640cd8",
+      "wire_header": {
+        "alg": "RS256",
+        "kid": "fEtqrhKT1bXAGafSdQoN1vXTRpI",
+        "nonce": "JKYtfkKwtDcKs3p__YkfmzQO5Wjw9weIZcmGY3NyTrs",
+        "typ": "JWT",
+        "x5t": "fEtqrhKT1bXAGafSdQoN1vXTRpI"
+      }
+    },
+    "pft_on_wire": {
+      "pft_fingerprint_sha256": "f4b25dc79761f770a1d42c7b489563a713521d850c86fdec7f8bd920a3e91c23",
+      "wire_header": {
+        "alg": "RS256",
+        "kid": "fEtqrhKT1bXAGafSdQoN1vXTRpI",
+        "nonce": "6eH-IPh382iPZ9uXU_HTDQAMYG0w65AgAsBZ0IMjWng",
+        "typ": "JWT",
+        "x5t": "fEtqrhKT1bXAGafSdQoN1vXTRpI"
+      }
+    }
+  },
+  "controls": {
+    "candidate": {
+      "classification": "accepted",
+      "elapsed_ms": 181.26,
+      "headers": {
+        "Content-Type": "application/json;odata.metadata=minimal;odata.streaming=true;IEEE754Compatible=false;charset=utf-8",
+        "Date": "Sat, 01 Aug 2026 21:51:09 GMT",
+        "client-request-id": "00000000-0000-0000-0000-000000000012",
+        "request-id": "00000000-0000-0000-0000-000000000012"
+      },
+      "label": "transformed_access_direct_pfat_candidate",
+      "method": "GET",
+      "status": 200,
+      "url": "https://graph.microsoft.com/v1.0/applications?%24top=1&%24select=id%2CappId%2CdisplayName"
+    },
+    "negative": {
+      "body": {
+        "error": {
+          "code": "InvalidAuthenticationToken",
+          "innerError": {
+            "client-request-id": "00000000-0000-0000-0000-000000000013",
+            "date": "2026-08-01T21:51:10",
+            "request-id": "00000000-0000-0000-0000-000000000013"
+          },
+          "message": "Inbound policy evaluation empty. Unknown failure."
+        }
+      },
+      "classification": "auth_rejected",
+      "elapsed_ms": 136.69,
+      "headers": {
+        "Content-Type": "application/json",
+        "Date": "Sat, 01 Aug 2026 21:51:09 GMT",
+        "WWW-Authenticate": "Bearer <redacted>\"\", authorization_uri=\"https://login.microsoftonline.com/common/oauth2/authorize\", client_id=\"00000000-0000-0000-0000-000000000006\"",
+        "client-request-id": "00000000-0000-0000-0000-000000000013",
+        "request-id": "00000000-0000-0000-0000-000000000013"
+      },
+      "label": "transformed_access_invalid_actor_control",
+      "message": "Inbound policy evaluation empty. Unknown failure.",
+      "method": "GET",
+      "status": 401,
+      "url": "https://graph.microsoft.com/v1.0/applications?%24top=1&%24select=id%2CappId%2CdisplayName"
+    },
+    "positive": {
+      "classification": "accepted",
+      "elapsed_ms": 216.86,
+      "headers": {
+        "Content-Type": "application/json;odata.metadata=minimal;odata.streaming=true;IEEE754Compatible=false;charset=utf-8",
+        "Date": "Sat, 01 Aug 2026 21:51:09 GMT",
+        "client-request-id": "00000000-0000-0000-0000-000000000011",
+        "request-id": "00000000-0000-0000-0000-000000000011"
+      },
+      "label": "raw_pft_bearer_positive_control",
+      "method": "GET",
+      "status": 200,
+      "url": "https://graph.microsoft.com/v1.0/applications?%24top=1&%24select=id%2CappId%2CdisplayName"
+    }
+  },
+  "evidence_paths": [
+    "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/run.py",
+    "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/results.md",
+    "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/summary.json",
+    "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/cleanup.json",
+    "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/logs/api-calls.log"
+  ],
+  "finished_at": "2026-08-01T21:51:10Z",
+  "frontier_delta": "The PFAT forwarding transform and correlated app-token assembly are live; a full product deployment is not required for the app-PFT receiver baseline.",
+  "interesting_signal": {
+    "classification": "medium",
+    "dag_status": "hypothesis-ready",
+    "dimensions": {
+      "actionability_and_msrc_relevance": {
+        "reason": "This confirms protocol mechanics but does not independently show an authorization boundary violation.",
+        "score": 0
+      },
+      "boundary_severity": {
+        "reason": "Both token legs carried the same application's preexisting authority and accessed only owned data.",
+        "score": 0
+      },
+      "evidence_strength": {
+        "reason": "Two fresh Entra-issued legs, full protected-receiver traces, a successful raw-PFT control, and an invalid-actor rejection were preserved.",
+        "score": 2
+      },
+      "fanout_across_products_principals_or_relying_parties": {
+        "reason": "The carrier is reusable, but live acceptance has been established for one Microsoft receiver and one app-principal class.",
+        "score": 1
+      },
+      "novelty_against_canonical_dedupe_key": {
+        "reason": "This is the first workspace live proof of a legitimate independently issued PFAT pair.",
+        "score": 2
+      },
+      "protected_effect_proximity_or_information_gain": {
+        "reason": "It resolves the load-bearing pair-construction and receiver-acceptance model needed for later boundary tests.",
+        "score": 2
+      }
+    },
+    "evidence": [
+      "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/summary.json#/components",
+      "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/summary.json#/controls/candidate",
+      "test-runs/z5067-pfat-fresh-agentid-pair-entra-receiver/summary.json#/components/pft_on_wire"
+    ],
+    "inference": "A legitimate owned app-PFT PFAT pair is obtainable without an additional product license.",
+    "maturity": "primitive",
+    "novelty_key": {
+      "carrier": "MSAuth1.0 PFAT",
+      "form": "owned app-PFT pair",
+      "forward_transform": "SHA-256 visible nonce",
+      "receiver": "Microsoft Graph"
+    },
+    "observation": "Microsoft issued correlated PFT and actor components and accepted their composite transport.",
+    "reproducible": true,
+    "title": "Owned app-PFT pair accepted by Microsoft Graph",
+    "type": "model-delta"
+  },
+  "interpretation": "Two independently issued app-only PFT components formed a legitimate pair after the required forwarding transform and Microsoft Graph accepted MSAuth1.0 PFAT.",
+  "live_test_admission": {
+    "authority_source": "direct-config",
+    "decided_at": "2026-08-01T21:51:09Z",
+    "decision": "admitted",
+    "decision_frame": {
+      "actor": "configured owned application and same-tenant owned service-account user",
+      "authority_conservation": "no new app, consent, role, user, deputy privilege, or credential is introduced",
+      "cleanup": "none required",
+      "cost": "four bounded OAuth/Graph reads",
+      "expected_fail_phase": "delegated token acquisition or PFAT protocol dispatch",
+      "first_party_assessment": "no first-party state change and no non-test principal",
+      "hypothesis": "A fresh delegated nonce-bearing Graph token and a fresh same-app app-only token form a legitimate PFAT pair that a real Microsoft receiver accepts.",
+      "kill_condition": "the configured app has no delegated grant, either component is not Entra-issued in the required shape, or both receiver paths reject it",
+      "mutation_axis": "PFAT composition only; remote state stays read-only",
+      "negative_control": "the same PFAT request with an invalid actor token is rejected",
+      "operation": "mint delegated and app-only Graph tokens, validate selected wire/claim fields, send the pair as MSAuth1.0 PFAT, and submit the same pair through assertion plus sub_assertion",
+      "positive_control": "the delegated PFT alone reads its own Graph /me record",
+      "protected_effect": "readback of the owned user's Graph profile by the composed authority",
+      "rate_limit": "single attempt per transition; no retries",
+      "readback": "full external responses with Bearer <redacted> redacted plus exact non-secret JWT wire headers and selected claims",
+      "recovery": "none required",
+      "security_invariant": "Pair legitimacy requires independently Entra-issued components, a nonce-bearing access leg, same-tenant and same-application correlation, and receiver acceptance; string assembly alone is insufficient.",
+      "setup_operator": "same configured customer tenant operator; no fixture change",
+      "starting_authority": "preexisting application credential, service-account credential, and grants",
+      "success_condition": "both component predicates hold and either direct PFAT or PFT-to-OBO is accepted by Microsoft",
+      "target": "Microsoft Graph and the tenant's Entra v2 token endpoint",
+      "target_ownership": "all identities and data are owned by the approved test tenant"
+    },
+    "missing_inputs": []
+  },
+  "observed_phase": "receiver-accepted",
+  "postmortem_hypothesis": "If transformed PFAT failed, the next distinction would be direct PFAT receiver policy versus nonce-transform serialization.",
+  "remote_test": true,
+  "run_id": "z5067",
+  "run_name": "z5067-pfat-fresh-agentid-pair-entra-receiver",
+  "schema_version": 1,
+  "started_at": "2026-08-01T21:51:09Z",
+  "subject": "fresh Microsoft-issued PFAT pair acquisition and receiver checks",
+  "testkit": {
+    "artifact_schema_version": 1,
+    "name": "research_testkit",
+    "version": "0.1.0"
+  },
+  "valid_dag_status_transition": "hypothesis-ready",
+  "verdict": "pfat-pair-obtained"
+}
